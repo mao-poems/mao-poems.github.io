@@ -1,0 +1,1727 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>毛泽东诗词 · 语录</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500&display=swap">
+<style>
+  :root{
+    --paper:#f4efe2;
+    --card:rgba(255,251,240,.5);
+    --ink:#1e1b16;
+    --ink-2:#4a443a;
+    --ink-3:#8a8272;
+    --line:rgba(30,27,22,.13);
+    --accent:#a8371f;
+    --accent-soft:rgba(168,55,31,.08);
+    --seal:#b0392a;
+    --shadow:0 1px 2px rgba(60,45,25,.05),0 10px 28px -18px rgba(60,45,25,.35);
+    --fs:1;
+  }
+  html[data-theme="dark"]{
+    --paper:#15130f;
+    --card:rgba(255,250,238,.045);
+    --ink:#e9e1cf;
+    --ink-2:#c3baa6;
+    --ink-3:#8d8574;
+    --line:rgba(233,225,207,.14);
+    --accent:#d9714f;
+    --accent-soft:rgba(217,113,79,.12);
+    --seal:#c2503a;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 14px 30px -20px rgba(0,0,0,.8);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1100px 520px at 12% -8%, rgba(168,55,31,.055), transparent 60%),
+      radial-gradient(900px 480px at 92% 4%, rgba(120,96,50,.05), transparent 62%),
+      var(--paper);
+    color:var(--ink);
+    font-family:"Noto Serif SC","Songti SC","STSong",SimSun,serif;
+    font-size:calc(16px * var(--fs));
+    line-height:1.9;
+    -webkit-font-smoothing:antialiased;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+    background-image:repeating-linear-gradient(0deg,rgba(120,100,60,.028) 0 1px,transparent 1px 4px);
+  }
+  .wrap{width:min(980px,100% - 2.6rem);margin:0 auto;position:relative;z-index:1}
+
+  header.topbar{
+    position:sticky;top:0;z-index:40;
+    background:var(--paper);
+    background:color-mix(in srgb,var(--paper) 88%,transparent);
+    backdrop-filter:blur(14px) saturate(1.15);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1.1rem;height:64px}
+  .brand{display:flex;align-items:center;gap:.62rem;flex:0 0 auto}
+  .seal{
+    width:30px;height:30px;display:grid;place-items:center;flex:0 0 auto;
+    background:var(--seal);color:#fdf7ec;border-radius:3px;
+    font-size:.92rem;font-weight:700;line-height:1;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.28);
+  }
+  .brand-txt{font-weight:700;letter-spacing:.14em;font-size:1.02rem;white-space:nowrap}
+  nav.tabs{display:flex;gap:.15rem;margin-left:.4rem}
+  nav.tabs button{
+    appearance:none;border:0;background:transparent;cursor:pointer;
+    font-family:inherit;font-size:.95rem;color:var(--ink-2);letter-spacing:.12em;
+    padding:.42rem .78rem;border-radius:999px;transition:.18s;
+  }
+  nav.tabs button:hover{color:var(--ink);background:var(--accent-soft)}
+  nav.tabs button[aria-selected="true"]{color:var(--accent);background:var(--accent-soft);font-weight:600}
+  .tools{margin-left:auto;display:flex;align-items:center;gap:.45rem}
+  .search{position:relative;display:flex;align-items:center}
+  .search input{
+    width:190px;height:34px;border:1px solid var(--line);background:transparent;
+    border-radius:999px;padding:0 1.9rem 0 2rem;font-family:inherit;font-size:.85rem;
+    color:var(--ink);outline:none;transition:.2s;
+  }
+  .search input::placeholder{color:var(--ink-3);letter-spacing:.04em}
+  .search input:focus{width:230px;border-color:color-mix(in srgb,var(--accent) 55%,var(--line));background:var(--card)}
+  .search svg{position:absolute;left:.68rem;width:14px;height:14px;stroke:var(--ink-3);fill:none;stroke-width:1.8}
+  .search input::-webkit-search-cancel-button{display:none}
+  .qclear{
+    position:absolute;right:.42rem;width:20px;height:20px;border:0;padding:0;
+    display:grid;place-items:center;border-radius:50%;cursor:pointer;
+    background:transparent;color:var(--ink-3);font-size:1rem;line-height:1;font-family:inherit;
+  }
+  .qclear:hover{background:var(--paper-2);color:var(--accent)}
+  .hero[hidden]{display:none}
+  .icon-btn{
+    appearance:none;cursor:pointer;border:1px solid var(--line);background:transparent;
+    color:var(--ink-2);height:34px;min-width:34px;padding:0 .55rem;border-radius:999px;
+    font-family:inherit;font-size:.82rem;letter-spacing:.04em;transition:.18s;
+  }
+  .icon-btn:hover{color:var(--ink);border-color:var(--ink-3);background:var(--card)}
+  .icon-btn:active{transform:translateY(1px)}
+  .icon-btn.on{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,var(--line));
+    background:color-mix(in srgb,var(--accent) 7%,var(--card))}
+  html[data-recite="on"] .verse{filter:blur(6px);transition:filter .22s}
+  html[data-recite="on"] .poem.revealed .verse{filter:none}
+  @media print{
+    .topbar,.filters,.p-foot,.toast,#modal{display:none !important}
+    .hero{display:none !important}
+    body{background:#fff}
+    .poem{box-shadow:none;border-color:#d8d3c8;break-inside:avoid;page-break-inside:avoid}
+    .poem::after{display:none}
+  }
+
+  .hero{padding:3.2rem 0 2rem;text-align:center}
+  .hero .kicker{font-size:.76rem;letter-spacing:.42em;color:var(--ink-3);margin-bottom:1.1rem;font-family:"Noto Sans SC",sans-serif}
+  .hero h1{
+    font-size:clamp(2.1rem,5.2vw,3.3rem);margin:0;font-weight:700;letter-spacing:.1em;
+    line-height:1.5;text-wrap:balance;
+  }
+  .hero .sub{margin-top:1.1rem;color:var(--ink-2);font-size:.95rem;letter-spacing:.16em}
+  .hero .rule{width:56px;height:2px;background:var(--accent);opacity:.7;margin:1.5rem auto 0}
+  .hero .quote{margin:2rem auto 0;max-width:34em;color:var(--ink-2);font-size:.95rem;letter-spacing:.08em}
+
+  .filters{
+    position:sticky;top:64px;z-index:30;
+    display:flex;flex-direction:column;gap:.5rem;
+    padding:.75rem 0 .7rem;border-bottom:1px solid var(--line);
+    background:var(--paper);
+    background:color-mix(in srgb,var(--paper) 92%,transparent);
+    backdrop-filter:blur(10px);
+  }
+  .frow{display:flex;align-items:center;gap:.38rem;flex-wrap:wrap}
+  .flabel{
+    flex:0 0 auto;font-size:.7rem;color:var(--ink-3);letter-spacing:.24em;
+    margin-right:.3rem;font-family:"Noto Sans SC",sans-serif;
+  }
+  .chip{
+    appearance:none;cursor:pointer;font-family:inherit;font-size:.84rem;letter-spacing:.08em;
+    border:1px solid var(--line);background:transparent;color:var(--ink-2);
+    padding:.28rem .8rem;border-radius:999px;transition:.18s;white-space:nowrap;
+  }
+  .chip:hover{border-color:var(--ink-3);color:var(--ink)}
+  .chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  html[data-theme="dark"] .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#181410}
+  .chip .n{opacity:.5;font-size:.72rem;margin-left:.32em;font-family:"Noto Sans SC",sans-serif;letter-spacing:0}
+  .chip[aria-pressed="true"] .n{opacity:.7}
+  .count{margin-left:auto;font-size:.78rem;color:var(--ink-3);letter-spacing:.1em;font-family:"Noto Sans SC",sans-serif}
+  .hint{
+    margin:0;padding:.15rem 0 0;font-size:.76rem;color:var(--accent);
+    letter-spacing:.06em;font-family:"Noto Sans SC",sans-serif;
+  }
+
+  .poems{padding:1.6rem 0 4rem;display:flex;flex-direction:column;gap:1.05rem}
+  .poem{
+    position:relative;background:var(--card);border:1px solid var(--line);
+    border-radius:4px;padding:1.5rem 1.7rem 1.2rem;box-shadow:var(--shadow);
+    transition:border-color .2s;cursor:pointer;
+  }
+  .poem:hover{border-color:color-mix(in srgb,var(--accent) 30%,var(--line))}
+  .poem::after{
+    content:"";position:absolute;left:0;top:1.5rem;width:2px;height:1.5rem;background:var(--accent);opacity:.55;
+  }
+  .p-head{display:flex;align-items:baseline;gap:.75rem;flex-wrap:wrap;margin-bottom:.6rem;padding-left:.85rem}
+  .p-head h3{margin:0;font-size:1.22rem;letter-spacing:.08em;font-weight:700}
+  .p-head .meta{font-size:.75rem;color:var(--ink-3);letter-spacing:.1em;font-family:"Noto Sans SC",sans-serif}
+  .wt{display:inline-block;font-size:.68rem;letter-spacing:.13em;padding:.1rem .42rem .14rem;
+    border:1px solid color-mix(in srgb,var(--accent) 40%,var(--line));
+    color:var(--accent);border-radius:2px;line-height:1.55;white-space:nowrap;
+    background:color-mix(in srgb,var(--accent) 5%,transparent);
+    font-family:"Noto Sans SC",sans-serif;vertical-align:.12rem;font-weight:400}
+  .verse{padding-left:.85rem;color:var(--ink)}
+  .verse p{margin:0;letter-spacing:.09em;line-height:2.05}
+  .verse .sec{font-size:.8rem;color:var(--ink-3);letter-spacing:.24em;margin:.45rem 0 .1rem}
+  mark.hit{
+    background:color-mix(in srgb,var(--accent) 18%,transparent);
+    color:inherit;border-radius:2px;padding:0 .05em;
+    box-shadow:0 0 0 1px color-mix(in srgb,var(--accent) 12%,transparent);
+  }
+  mark.hl{
+    background:none;color:var(--accent);font-style:normal;
+    background-image:linear-gradient(transparent 64%,var(--accent-soft) 64%);
+    padding:0 .06em;
+  }
+  .note{
+    margin:.85rem 0 0;padding-left:.85rem;font-size:.82rem;color:var(--ink-3);
+    letter-spacing:.05em;line-height:1.8;font-family:"Noto Sans SC",sans-serif;
+  }
+  .pub{
+    margin:.3rem 0 0;padding-left:.85rem;font-size:.76rem;color:var(--ink-3);
+    letter-spacing:.03em;line-height:1.75;font-family:"Noto Sans SC",sans-serif;
+    display:flex;gap:.4rem;align-items:flex-start;
+  }
+  .pub b{
+    flex:0 0 auto;font-weight:400;color:var(--accent);opacity:.85;
+    border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);
+    border-radius:2px;padding:0 .3em;font-size:.68rem;line-height:1.6;letter-spacing:.1em;margin-top:.15em;
+  }
+  .p-foot{display:flex;justify-content:flex-end;gap:1.1rem;margin-top:.5rem}
+  .linkbtn{
+    appearance:none;border:0;background:transparent;cursor:pointer;color:var(--ink-3);
+    font-family:inherit;font-size:.76rem;letter-spacing:.14em;padding:.2rem .1rem;
+    border-bottom:1px solid transparent;transition:.18s;
+  }
+  .linkbtn:hover{color:var(--accent);border-bottom-color:var(--accent)}
+
+  .quotes{padding:1.8rem 0 4rem}
+  .qgroup{margin-bottom:2.2rem}
+  .qgroup h2{
+    font-size:1rem;letter-spacing:.3em;font-weight:600;color:var(--accent);
+    margin:0 0 .2rem;display:flex;align-items:center;gap:.8rem;
+  }
+  .qgroup h2::after{content:"";flex:1;height:1px;background:var(--line)}
+  .qgroup .desc{font-size:.78rem;color:var(--ink-3);letter-spacing:.08em;margin:0 0 .8rem;font-family:"Noto Sans SC",sans-serif}
+  .q{
+    position:relative;padding:.85rem 1.1rem .85rem 2.6rem;border-bottom:1px dashed var(--line);
+    cursor:pointer;transition:.18s;
+  }
+  .q:last-child{border-bottom:0}
+  .q:hover{background:var(--accent-soft)}
+  .q::before{
+    content:"“";position:absolute;left:.85rem;top:.45rem;font-size:2rem;line-height:1;
+    color:var(--accent);opacity:.35;font-family:Georgia,serif;
+  }
+  .q .txt{margin:0;letter-spacing:.06em;line-height:1.95}
+  .q .src{margin:.3rem 0 0;font-size:.75rem;color:var(--ink-3);letter-spacing:.06em;font-family:"Noto Sans SC",sans-serif}
+
+  .about{padding:2rem 0 5rem;max-width:46em}
+  .about h2{font-size:1.1rem;letter-spacing:.2em;margin:0 0 .9rem}
+  .about p{color:var(--ink-2);font-size:.92rem;margin:0 0 .9rem}
+  .about .list{border-top:1px solid var(--line);margin-top:1.4rem}
+  .about .list div{
+    display:flex;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--line);
+    font-size:.88rem;color:var(--ink-2);
+  }
+  .about .list span:first-child{color:var(--ink-3);flex:0 0 6.5em;letter-spacing:.1em;font-family:"Noto Sans SC",sans-serif;font-size:.8rem}
+
+  /* ===== 详情弹层 ===== */
+  .modal{
+    position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:1.2rem;
+    background:rgba(20,16,10,.5);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .2s;
+  }
+  .modal.on{opacity:1;pointer-events:auto}
+  .sheet{
+    position:relative;width:min(720px,100%);max-height:86vh;overflow:auto;
+    background:var(--paper);border:1px solid var(--line);border-radius:4px;
+    box-shadow:0 30px 70px -30px rgba(0,0,0,.55);
+    padding:2rem 2rem 1.6rem;transform:translateY(10px);transition:transform .22s;
+  }
+  .modal.on .sheet{transform:none}
+  .sheet .close{
+    position:absolute;right:.9rem;top:.7rem;appearance:none;border:0;background:transparent;
+    cursor:pointer;color:var(--ink-3);font-size:1.3rem;line-height:1;padding:.4rem;font-family:inherit;
+  }
+  .sheet .close:hover{color:var(--accent)}
+  .sheet h2{margin:0 0 .3rem;font-size:1.4rem;letter-spacing:.1em;padding-right:2rem}
+  .sheet .smeta{font-size:.78rem;color:var(--ink-3);letter-spacing:.12em;font-family:"Noto Sans SC",sans-serif;margin-bottom:1.1rem}
+  .sheet .sbody p{margin:0;letter-spacing:.08em;line-height:2.05}
+  .sheet .sbody .sec{font-size:.8rem;color:var(--ink-3);letter-spacing:.24em;margin:.5rem 0 .1rem}
+  .sheet h4{
+    font-size:.76rem;letter-spacing:.26em;color:var(--accent);font-weight:400;
+    margin:1.5rem 0 .5rem;padding-top:1rem;border-top:1px solid var(--line);
+    font-family:"Noto Sans SC",sans-serif;
+  }
+  .sheet .txt{font-size:.9rem;color:var(--ink-2);line-height:1.95;margin:0;letter-spacing:.04em}
+  .sheet .acts{display:flex;justify-content:flex-end;gap:1rem;margin-top:1.4rem}
+
+  footer{border-top:1px solid var(--line);padding:1.8rem 0 2.6rem;text-align:center;color:var(--ink-3);font-size:.78rem;letter-spacing:.14em;font-family:"Noto Sans SC",sans-serif}
+  #toast{
+    position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,14px);
+    background:var(--ink);color:var(--paper);padding:.5rem 1.1rem;border-radius:999px;
+    font-size:.8rem;letter-spacing:.12em;opacity:0;pointer-events:none;transition:.24s;z-index:99;
+    font-family:"Noto Sans SC",sans-serif;
+  }
+  #toast.on{opacity:.95;transform:translate(-50%,0)}
+  .empty{padding:3rem 0;text-align:center;color:var(--ink-3);letter-spacing:.12em;line-height:2.1}
+
+  @media (max-width:720px){
+    .wrap{width:min(980px,100% - 1.8rem)}
+    .bar{height:auto;padding:.6rem 0;flex-wrap:wrap;gap:.5rem .7rem}
+    .brand-txt{font-size:.92rem;letter-spacing:.08em}
+    nav.tabs{order:3;width:100%;margin:0;justify-content:space-between;border-top:1px solid var(--line);padding-top:.4rem}
+    nav.tabs button{flex:1;text-align:center;padding:.35rem .2rem;font-size:.88rem;letter-spacing:.06em}
+    .tools{margin-left:auto}
+    .search input{width:120px}
+    .search input:focus{width:140px}
+    .filters{top:0;position:static;padding:.6rem 0 .55rem;gap:.42rem}
+    .frow{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:.1rem}
+    .frow::-webkit-scrollbar{display:none}
+    .flabel{font-size:.66rem;letter-spacing:.14em;margin-right:.1rem}
+    .chip{font-size:.8rem;padding:.24rem .68rem}
+    .count{margin-left:.5rem;font-size:.72rem}
+    .hero{padding:2.2rem 0 1.2rem}
+    .poem{padding:1.1rem 1rem .9rem}
+    .p-head h3{font-size:1.06rem}
+    .verse p{letter-spacing:.04em;line-height:1.95}
+    .verse,.p-head,.note,.pub{padding-left:.55rem}
+    .q{padding-left:2.1rem}
+    .sheet{padding:1.5rem 1.2rem 1.2rem;max-height:90vh}
+    .sheet h2{font-size:1.2rem}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap bar">
+    <div class="brand"><span class="seal">毛</span><span class="brand-txt">诗词 · 语录</span></div>
+    <nav class="tabs" id="tabs">
+      <button data-view="poems" aria-selected="true">诗词</button>
+      <button data-view="quotes" aria-selected="false">语录</button>
+      <button data-view="about" aria-selected="false">说明</button>
+    </nav>
+    <div class="tools">
+      <label class="search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg>
+        <input id="q" type="search" placeholder="搜索" autocomplete="off" enterkeyhint="search">
+        <button class="qclear" id="qClear" type="button" aria-label="清除搜索" hidden>×</button>
+      </label>
+      <button class="icon-btn" id="randBtn" title="随机读一首">随</button>
+      <button class="icon-btn" id="reciteBtn" title="开启背诵模式" aria-pressed="false">诵</button>
+      <button class="icon-btn" id="fsBtn" title="调整字号">A</button>
+      <button class="icon-btn" id="themeBtn" title="切换夜读">夜</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" id="hero">
+    <p class="kicker">一 九 〇 二 —— 一 九 七 四</p>
+    <h1>数风流人物<br>还看今朝</h1>
+    <p class="sub">毛泽东诗词 · 语录选编</p>
+    <div class="rule"></div>
+    <p class="quote">「诗言志」——八十八首旧体诗词，横跨少年出乡关到暮年读史，每首标注出处与创作背景；另录一百三十八则语录，皆注篇名年份。存疑、伪作与改笔之作另置一组，朱标注明。</p>
+  </section>
+
+  <section id="view-poems">
+    <div class="filters" id="filters">
+      <div class="frow" id="periodRow"><span class="flabel">时期</span><span class="count" id="count"></span></div>
+      <div class="frow" id="typeRow"><span class="flabel">体裁</span></div>
+    </div>
+    <div class="poems" id="poems"></div>
+  </section>
+
+  <section id="view-quotes" hidden>
+    <div class="quotes" id="quotes"></div>
+  </section>
+
+  <section id="view-about" hidden>
+    <div class="about">
+      <h2>关于本页</h2>
+      <p>本页收录毛泽东旧体诗词八十八首。按创作时期分五段：青年时代、井冈山、长征、延安与解放、建设年代；又按体裁分十类：七律、七绝、五律、五古、五言、七古、四言、六言、杂言、词。词作另标词牌名。末附「存疑与伪作」一组，凡标题旁有朱色小签者，签上写明了它的性质：存疑、传抄、改作、非毛作、伪作。</p>
+      <p>篇目以《毛泽东诗词集》（中央文献出版社，1996）为基础，兼收《毛泽东诗词全编鉴赏》增订本所载，以及题词、联句、残句，共八十八首。正文逐首校订，出处与创作背景随诗注出。</p>
+            <p>每首诗下标注出处——首次刊布的报刊或收入的诗集；点开任一诗题（或点卡片），可查看该诗的创作背景。</p>
+      <p>搜索覆盖诗句、诗题、词牌、年代与出处，也认拼音（如 cangshan）；标点、空格不影响结果，命中处标朱色，计数显示在筛选栏右侧。</p>
+      <p>工具栏上的「随」随机抽一首；「诵」进背诵模式——诗文先虚化，点一下卡片才揭开，再点才看背景与出处。字号与夜读按本机记住；直接打印本页会自动隐去按钮和筛选条，可以裁下来背。</p>
+      <div class="list">
+        <div><span>诗词</span><span>88 首 · 5 个时期 · 10 类体裁 · 1902—1974</span></div>
+        <div><span>另附</span><span>存疑与伪作 3 件 · 均朱标注明</span></div>
+        <div><span>诗 / 词</span><span>诗 54 首 · 词 34 首</span></div>
+        <div><span>语录</span><span>138 则 · 7 类 · 注明篇名与年份</span></div>
+        <div><span>体例</span><span>诗题 · 年代 · 体裁 · 正文 · 题解 · 出处 · 创作背景</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>诗词文章，千古风流 · 本页仅供阅读研习</footer>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="close" id="mClose" aria-label="关闭">×</button>
+    <h2 id="mTitle"></h2>
+    <p class="smeta" id="mMeta"></p>
+    <div class="sbody" id="mBody"></div>
+    <h4>创 作 背 景</h4>
+    <p class="txt" id="mBg"></p>
+    <h4>出 处</h4>
+    <p class="txt" id="mPub"></p>
+    <div class="acts"><button class="linkbtn" id="mCopy">复制全文</button></div>
+  </div>
+</div>
+
+<div id="toast">已复制</div>
+
+<script>
+/* ============ 拼音字表（构建时注入） ============ */
+const PY_GROUPS = {"ai":"埃挨哎唉哀皑癌蔼矮艾碍爱隘捱嗳嗌嫒瑷暧砹锿霭","an":"鞍氨安俺按暗岸胺案谙埯揞犴庵桉铵鹌黯","ao":"凹敖熬翱袄傲奥懊澳坳拗嗷岙廒遨媪骜獒聱螯鏊鳌鏖","ba":"芭捌扒叭吧笆八疤巴拔跋靶把耙坝霸罢爸茇菝岜灞钯粑鲅魃","bai":"白柏百摆佰败拜稗捭掰擘","ban":"斑班搬扳般颁板版扮拌伴瓣半办绊阪坂钣瘢癍舨","bang":"邦帮梆榜膀绑棒磅蚌镑傍谤蒡浜","bao":"苞胞包褒薄雹保堡饱宝抱报暴豹鲍爆勹葆孢煲鸨褓趵龅","bo":"剥玻菠播拨钵波博勃搏铂箔伯帛舶脖膊渤驳卜亳啵饽檗礴钹鹁簸跛踣","bei":"杯碑悲卑北辈背贝钡倍狈备惫焙被孛陂邶蓓呗悖碚鹎褙鐾鞴","ben":"奔苯本笨畚坌贲锛","beng":"崩绷甭泵蹦迸嘣甏","bi":"逼鼻比鄙笔彼碧蓖蔽毕毙毖币庇痹闭敝弊必壁臂避陛匕俾荜荸萆薜吡哔狴庳愎滗濞弼妣婢嬖璧畀铋秕裨筚箅篦舭襞跸髀","pi":"辟坯砒霹批披劈琵毗啤脾疲皮匹痞僻屁譬丕仳陴邳郫圮埤鼙芘擗噼庀淠媲纰枇甓睥罴铍癖疋蚍蜱貔","bian":"鞭边编贬扁便变卞辨辩辫遍匾弁苄忭汴缏煸砭碥窆褊蝙笾鳊","biao":"标彪膘表婊骠杓飑飙飚灬镖镳瘭裱鳔髟","bie":"鳖憋别瘪蹩","bin":"彬斌濒滨宾摈傧豳缤玢槟殡膑镔髌鬓","bing":"兵冰柄丙秉饼炳病并禀冫邴摒","po":"泊坡泼颇婆破魄迫粕叵鄱珀钋钷皤笸","bu":"捕哺补埠不布步簿部怖卟逋瓿晡钚钸醭","ca":"擦嚓礤","cai":"猜裁材才财睬踩采彩菜蔡","can":"餐参蚕残惭惨灿掺孱骖璨粲黪","cang":"苍舱仓沧藏伧","cao":"操糙槽曹草艹嘈漕螬艚","ce":"厕策侧册测恻","ceng":"层蹭曾噌","cha":"插叉茬茶查碴搽察岔差诧猹馇汊姹杈槎檫锸镲衩","chai":"拆柴豺侪钗瘥虿","chan":"搀蝉馋谗缠铲产阐颤冁谄蒇廛忏潺澶羼婵骣觇禅镡蟾躔","chang":"昌猖场尝常偿肠厂敞畅唱倡伥鬯苌菖徜怅惝阊娼嫦昶氅鲳","zhang":"长樟章彰漳张掌涨杖丈帐账仗胀瘴障仉鄣幛嶂獐嫜璋蟑","chao":"超抄钞朝嘲潮巢吵炒怊晁焯耖","che":"车扯撤掣彻澈坼屮砗","chen":"郴臣辰尘晨忱沉陈趁衬谌谶抻嗔宸琛榇碜龀","cheng":"撑称城橙成呈乘程惩澄诚承逞骋秤丞埕枨柽晟塍瞠铖裎蛏酲","chi":"吃痴持池迟弛驰耻齿侈尺赤翅斥炽傺坻墀茌叱哧啻嗤彳饬媸敕眵鸱瘛褫蚩螭笞篪踟魑","shi":"匙师失狮施湿诗尸虱十石拾时食蚀实识史矢使屎驶始式示士世柿事拭誓逝势是嗜噬适仕侍释饰氏市恃室视试似谥埘莳蓍弑饣轼贳炻礻铈螫舐筮豉豕鲥鲺栻","chong":"充冲虫崇宠茺忡憧铳舂艟","chou":"抽酬畴踌稠愁筹仇绸瞅丑臭俦帱惆瘳雠","chu":"初出橱厨躇锄雏滁除楚础储矗搐触处畜亍刍怵憷绌杵楮樗褚蜍蹰黜","chuan":"川穿椽传船喘串舛遄巛氚钏舡","chuang":"疮窗幢床闯创怆","chui":"吹炊捶锤垂椎陲棰槌","chun":"春椿醇唇淳纯蠢莼鹑蝽","chuo":"戳绰辶辍踔龊","ci":"疵茨磁雌辞慈瓷词此刺赐次伺茈呲祠鹚糍","cong":"聪葱囱匆从丛苁淙骢琮璁枞","cu":"粗醋簇促蔟徂猝殂酢蹙蹴","cui":"摧崔催脆瘁粹淬翠萃啐悴璀榱毳","cun":"村存寸忖皴","cuo":"磋撮搓措挫错厝嵯脞锉矬痤鹾蹉","da":"搭达答瘩打大耷哒嗒怛妲沓褡笪靼鞑","dai":"呆歹傣戴带殆代贷袋待逮怠埭甙呔岱迨骀绐玳黛","dan":"耽担丹单郸掸胆旦氮但惮淡诞弹蛋儋萏啖澹殚赕眈疸瘅聃箪","dang":"当挡党荡档谠凼菪宕砀铛裆","dao":"刀捣蹈倒岛祷导到稻悼道盗刂叨忉氘焘纛","de":"德得的锝","deng":"蹬灯登等瞪凳邓噔嶝戥磴镫簦","di":"堤低滴迪敌笛狄涤翟嫡抵底地蒂第帝弟递缔氐籴诋谛邸荻嘀娣柢棣觌砥碲睇镝羝骶","dian":"颠掂滇碘点典靛垫电佃甸店惦奠淀殿阽坫巅玷钿癜癫簟踮","diao":"碉叼雕凋刁掉吊钓调铞铫貂鲷","die":"跌爹碟蝶迭谍叠垤堞揲喋嗲牒瓞耋蹀鲽","ding":"丁盯叮钉顶鼎锭定订仃啶玎腚碇铤疔耵酊","diu":"丢铥","dong":"东冬董懂动栋侗恫冻洞垌咚岽峒氡胨胴硐鸫","dou":"兜抖斗陡豆逗痘都蔸窦蚪篼","du":"督毒犊独读堵睹赌杜镀肚度渡妒芏嘟渎椟牍碡蠹笃髑黩","duan":"端短锻段断缎椴煅簖","dui":"堆兑队对怼憝碓镦","dun":"墩吨蹲敦顿囤钝盾遁沌炖砘礅盹趸","duo":"掇哆多夺垛躲朵跺舵剁惰堕咄哚缍柁铎裰踱","e":"蛾峨鹅俄额讹娥恶厄扼遏鄂饿噩谔垩苊莪萼呃愕阏屙婀轭腭锇锷鹗颚鳄","en":"恩蒽摁","er":"而儿耳尔饵洱二贰佴迩珥铒鸸鲕","fa":"发罚筏伐乏阀法珐垡砝","fan":"藩帆番翻樊矾钒繁凡烦反返范贩犯饭泛蕃蘩幡梵燔畈蹯","fang":"坊芳方肪房防妨仿访纺放匚邡枋钫舫鲂","fei":"菲非啡飞肥匪诽吠肺废沸费芾狒悱淝妃绯榧腓斐扉镄痱蜚篚翡霏鲱","fen":"芬酚吩氛分纷坟焚汾粉奋份忿愤粪偾瀵棼鲼鼢蕡","feng":"丰封枫蜂峰锋风疯烽逢冯缝讽奉凤俸酆葑唪沣砜","fu":"佛夫敷肤孵扶拂辐幅氟符伏俘服浮涪福袱弗甫抚辅俯釜斧腑府腐赴副覆赋复傅付阜父腹负富讣附妇缚咐匐凫阝郛芙苻茯莩菔拊呋幞怫滏艴孚驸绂绋桴赙祓砩黻黼罘稃馥蚨蜉蝠蝮麸趺跗鲋鳆","fou":"否缶","pu":"脯扑铺仆莆葡菩蒲埔朴圃普浦谱曝瀑匍噗溥濮璞攴氆攵镤镨蹼","gai":"该改概钙盖溉丐陔垓戤赅","gan":"干甘杆柑竿肝赶感秆敢赣坩苷尴擀泔淦澉绀橄旰矸疳酐","gang":"冈刚钢缸肛纲岗港杠戆罡筻","gao":"篙皋高膏羔糕搞镐稿告睾诰郜藁缟槔槁杲锆","ge":"哥歌搁戈鸽胳疙割革葛格阁隔铬个各咯鬲仡哿圪塥嗝纥搿膈硌镉袼虼舸骼","gei":"给","gen":"根跟亘茛哏艮","geng":"耕更庚羹埂耿梗哽赓绠鲠","gong":"工攻功恭龚供躬公宫弓巩汞拱贡共廾珙肱蚣觥","gou":"钩勾沟苟狗垢构购够佝诟岣遘媾缑枸觏彀笱篝鞲","gu":"辜菇咕箍估沽孤姑鼓古蛊骨谷股故顾固雇嘏诂菰呱崮汩梏轱牯牿臌毂瞽罟钴锢鸪鹄痼蛄酤觚鲴鹘","gua":"刮瓜剐寡挂褂卦诖栝胍鸹聒","guai":"乖拐怪掴","guan":"棺关官冠观管馆罐惯灌贯倌莞掼涫盥鹳鳏","guang":"光广逛咣犷桄胱","gui":"瑰规圭硅归龟闺轨鬼诡癸桂柜跪贵刽傀炔匦刿庋宄妫桧晷皈簋鲑鳜","gun":"辊滚棍丨衮绲磙鲧","guo":"锅郭国果裹过馘埚呙帼崞猓椁虢蜾蝈","hai":"骸孩海氦亥害骇还嗨胲醢","han":"酣憨邯韩含涵寒函喊罕翰撼捍旱憾悍焊汗汉邗菡撖阚瀚晗焓顸颔蚶鼾","hang":"夯杭航沆绗珩颃","hao":"壕嚎豪毫郝好耗号浩貉蒿薅嗥嚆濠灏昊皓颢蚝","he":"呵喝荷菏核禾和何合盒阂河涸赫褐鹤贺诃劾壑嗬阖曷盍颌蚵翮","hei":"嘿黑","hen":"痕很狠恨","heng":"哼亨横衡恒蘅桁","hong":"轰哄烘虹鸿洪宏弘红黉訇讧荭蕻薨闳泓","hou":"喉侯猴吼厚候后堠後逅瘊篌糇鲎骺","hu":"呼乎忽瑚壶葫胡蝴狐糊湖弧虎唬护互沪户冱唿囫岵猢怙惚浒滹琥槲轷觳烀煳戽扈祜瓠鹕鹱虍笏醐斛","hua":"花哗华猾滑画划化话骅桦铧","huai":"槐徊怀淮坏踝","huan":"欢环桓缓换患唤痪豢焕涣宦幻郇奂萑擐圜獾洹浣漶寰逭缳锾鲩鬟","huang":"荒慌黄磺蝗簧皇凰惶煌晃幌恍谎隍徨湟潢遑璜肓癀蟥篁鳇","hui":"灰挥辉徽恢蛔回毁悔慧卉惠晦贿秽会烩汇讳诲绘诙茴荟蕙咴哕喙隳洄浍彗缋珲晖恚虺蟪麾","hun":"荤昏婚魂浑混诨馄阍溷","huo":"豁活伙火获或惑霍货祸劐藿攉嚯夥砉钬锪镬耠蠖","ji":"击圾基机畸稽积箕肌饥迹激讥鸡姬绩缉吉极棘辑籍集及急疾汲即嫉级挤几脊己蓟技冀季伎祭剂悸济寄寂计记既忌际妓继纪藉丌亟乩剞佶偈诘墼芨芰荠蒺蕺掎叽咭哜唧岌嵴洎彐屐骥畿玑楫殛戟戢赍觊犄齑矶羁嵇稷瘠虮笈笄暨跻跽霁鲚鲫髻麂","jia":"嘉枷夹佳家加荚颊贾甲钾假稼价架驾嫁茄郏葭岬浃迦珈戛胛恝铗镓痂瘕袷蛱笳袈跏","jian":"歼监坚尖笺间煎兼肩艰奸缄茧检柬碱硷拣捡简俭剪减荐鉴践贱见键箭件健舰剑饯渐溅涧建僭谏谫菅蒹搛囝湔蹇謇缣枧楗戋戬牮犍毽腱睑锏鹣裥笕翦趼踺鲣鞯","kan":"槛刊堪勘坎砍看侃莰戡龛瞰","jiang":"僵姜将浆江疆蒋桨奖讲匠酱降茳洚绛缰犟礓耩糨豇","jiao":"蕉椒礁焦胶交郊浇骄娇搅铰矫侥脚狡角饺缴绞剿教酵轿较叫窖佼僬艽茭挢噍峤徼湫姣敫皎鹪蛟醮跤鲛","jue":"嚼撅攫抉掘倔爵觉决诀绝厥劂谲矍蕨噘噱崛獗孓珏桷橛爝镢蹶觖屩","jie":"揭接皆秸街阶截劫节杰捷睫竭洁结解姐戒芥界借介疥诫届讦卩拮喈嗟婕孑桀碣疖颉蚧羯鲒骱","ju":"桔鞠拘狙疽居驹菊局咀矩举沮聚拒据巨具距踞锯俱句惧炬剧倨讵苣苴莒菹掬遽屦琚椐榘榉橘犋飓钜锔窭裾趄醵踽龃雎鞫","jin":"巾筋斤金今津襟紧锦仅谨进靳晋禁近烬浸尽劲卺荩堇噤馑廑妗缙瑾槿赆觐钅衿矜","jing":"荆兢茎睛晶鲸京惊精粳经井警景颈静境敬镜径痉靖竟竞净刭儆阱菁獍憬泾迳弪婧肼胫腈旌靓","jiong":"炯窘冂迥炅扃","jiu":"揪究纠玖韭久灸九酒厩救旧臼舅咎就疚僦啾阄柩桕鸠鹫赳鬏","juan":"捐鹃娟倦眷卷绢鄄狷涓桊蠲锩镌隽","jun":"均菌钧军君峻俊竣浚郡骏捃皲麇","ka":"喀咖卡佧咔胩","kai":"开揩楷凯慨剀垲蒈忾恺铠锎锴","kang":"康慷糠扛抗亢炕伉闶钪","kao":"考拷烤靠尻栲犒铐","ke":"坷苛柯棵磕颗科壳咳可渴克刻客课嗑岢恪溘骒缂珂轲氪瞌钶锞稞疴窠颏蝌髁","ken":"肯啃垦恳裉龈","keng":"坑吭铿","kong":"空恐孔控倥崆箜","kou":"抠口扣寇芤蔻叩眍筘","ku":"枯哭窟苦酷库裤刳堀喾绔骷","kua":"夸垮挎跨胯侉","kuai":"块筷侩快蒯郐哙狯脍","kuan":"宽款髋","kuang":"匡筐狂框矿眶旷况诓诳邝圹夼哐纩贶","kui":"亏盔岿窥葵奎魁馈愧溃馗匮夔隗蒉揆喹喟悝愦逵暌睽聩蝰篑跬","kun":"坤昆捆困悃阃琨锟醌鲲髡","kuo":"括扩廓阔蛞","la":"垃拉喇蜡腊辣啦剌邋旯砬瘌","lai":"莱来赖崃徕涞濑赉睐铼癞籁","lan":"蓝婪栏拦篮阑兰澜谰揽览懒缆烂滥岚漤榄斓罱镧褴","lang":"琅榔狼廊郎朗浪莨蒗啷阆锒稂螂","lao":"捞劳牢老佬姥酪烙涝潦唠崂栳铑铹痨耢醪","lei":"勒雷镭蕾磊累儡垒擂类泪羸诔嘞嫘缧檑耒酹","le":"乐肋了仂叻泐鳓","leng":"棱楞冷塄愣","li":"厘梨犁黎篱狸离漓理李里鲤礼莉荔吏栗丽厉励砾历利傈例俐痢立粒沥隶力璃哩俪俚郦坜苈莅蓠藜呖唳喱猁溧澧逦娌嫠骊缡枥栎轹戾砺詈罹锂鹂疠疬蛎蜊蠡笠篥粝醴跞雳鲡鳢黧","lian":"联莲连镰廉怜涟帘敛脸链恋炼练蔹奁潋濂琏楝殓臁裢裣蠊鲢","liang":"粮凉梁粱良两辆量晾亮谅墚椋踉魉","liao":"撩聊僚疗燎寥辽撂镣廖料蓼尥嘹獠寮缭钌鹩","lie":"列裂烈劣猎冽埒捩咧洌趔躐鬣","lin":"琳林磷霖临邻鳞淋凛赁吝拎蔺啉嶙廪懔遴檩辚膦瞵粼躏麟","ling":"玲菱零龄铃伶羚凌灵陵岭领另令酃苓呤囹泠绫柃棂瓴聆蛉翎鲮","liu":"溜琉榴硫馏留刘瘤流柳六浏遛骝绺旒熘锍镏鹨鎏","long":"龙聋咙笼窿隆垄拢陇垅茏泷珑栊胧砻癃","lou":"楼娄搂篓漏陋偻蒌喽嵝镂瘘耧蝼髅","lu":"芦卢颅庐炉掳卤虏鲁麓碌露路赂鹿潞禄录陆戮垆撸噜泸渌漉逯璐栌橹轳辂辘氇胪镥鸬鹭簏舻鲈","lv":"驴吕铝侣旅履屡缕虑氯律率滤绿捋闾榈膂稆褛","luan":"峦挛孪滦卵乱脔娈栾鸾銮","lve":"掠略锊","lun":"抡轮伦仑沦纶论囵","luo":"萝螺罗逻锣箩骡裸落洛骆络倮蠃荦摞猡泺漯珞椤脶镙瘰雒","ma":"妈麻玛码蚂马骂嘛吗唛犸嬷杩蟆","mai":"埋买麦卖迈脉劢荬霾","man":"瞒馒蛮满蔓曼慢漫谩墁幔缦熳镘颟螨鳗鞔","mang":"芒茫盲氓忙莽邙漭硭蟒","mao":"猫茅锚毛矛铆卯茂冒帽貌贸袤茆峁泖瑁昴牦耄旄懋瞀蝥蟊髦","me":"么","mei":"玫枚梅酶霉煤没眉媒镁每美昧寐妹媚莓嵋猸浼湄楣镅鹛袂魅","men":"门闷们扪焖懑钔","meng":"萌蒙檬盟锰猛梦孟勐甍瞢懵朦礞虻蜢蠓艋艨","mi":"眯醚靡糜迷谜弥米秘觅泌蜜密幂芈冖谧蘼咪嘧猕汨宓弭脒祢敉糸縻麋","mian":"棉眠绵冕免勉娩缅面沔渑湎宀腼眄","miao":"苗描瞄藐秒渺庙妙喵邈缈杪淼眇鹋","mie":"蔑灭乜咩蠛篾","min":"民抿皿敏悯闽苠岷闵泯缗珉愍黾鳘","ming":"明螟鸣铭名命冥茗溟暝瞑酩","miu":"谬","mo":"摸摹蘑模膜磨摩魔抹末莫墨默沫漠寞陌谟茉蓦馍嫫殁镆秣瘼耱貊貘麽","mou":"谋牟某侔哞缪眸蛑鍪","mu":"拇牡亩姆母墓暮幕募慕木目睦牧穆仫坶苜沐毪钼","na":"拿哪呐钠那娜纳捺肭镎衲","nai":"氖乃奶耐奈鼐艿萘柰","nan":"南男难喃囡楠腩蝻赧","nang":"囊攮囔馕曩","nao":"挠脑恼闹淖孬垴呶猱瑙硇铙蛲","nei":"馁内","neng":"能","ni":"妮霓倪泥尼拟你匿腻逆溺伲坭猊怩昵旎睨铌鲵","nian":"蔫拈年碾撵捻念辗廿埝辇黏鲇鲶","niang":"娘酿","niao":"鸟尿茑嬲脲袅","ning":"柠狞凝宁拧泞佞咛甯聍","niu":"牛扭钮纽狃忸妞","nong":"脓浓农弄侬哝","nu":"奴努怒弩胬孥驽","nv":"女恧钕衄","nuan":"暖","nuo":"挪懦糯诺傩搦喏锘","ou":"欧鸥殴藕呕偶沤讴怄瓯耦","pa":"啪趴爬帕怕琶葩杷筢","pai":"拍排牌徘湃派俳蒎哌","pan":"攀潘盘磐盼畔判叛拚爿泮袢襻蟠蹒","pang":"乓庞旁耪胖彷滂逄螃","pao":"抛咆刨炮袍跑泡匏狍庖脬疱","pei":"呸胚培裴赔陪配佩沛辔帔旆锫醅霈","pen":"喷盆湓","peng":"砰抨烹澎彭蓬棚硼篷膨朋鹏捧碰堋嘭怦蟛","pian":"篇偏片骗谝骈犏胼翩蹁","piao":"飘漂瓢票剽嘌嫖缥殍瞟螵","pin":"拼频贫品聘姘嫔榀牝颦","ping":"乒坪苹萍平凭瓶评屏俜娉枰鲆","qi":"期欺栖戚妻七凄漆柒沏其棋奇歧畦崎脐齐旗祈祁骑起岂乞企启契砌器气迄弃汽泣讫亓俟圻芑芪萁萋葺蕲嘁屺岐汔淇骐绮琪琦杞桤槭耆祺憩碛颀蛴蜞綦綮蹊鳍麒","qia":"掐恰洽葜髂","qian":"牵扦钎铅千迁签仟谦乾黔钱钳前潜遣浅谴堑嵌欠歉倩佥阡凵芊芡茜掮岍悭慊骞搴褰缱椠肷愆钤虔箝","qiang":"枪呛腔羌墙蔷强抢丬戕嫱樯戗炝锖锵镪襁蜣羟跄","qiao":"橇锹敲悄桥瞧乔侨巧鞘撬翘峭俏窍劁诮谯荞愀憔缲樵硗跷鞒","qie":"切且怯窃郄惬妾挈锲箧","qin":"钦侵亲秦琴勤芹擒禽寝沁芩揿吣嗪噙溱檎锓螓衾","qing":"青轻氢倾卿清擎晴氰情顷请庆苘圊檠磬蜻罄箐謦鲭黥","qiong":"琼穷邛芎茕穹蛩筇跫銎","qiu":"秋丘邱球求囚酋泅俅巯犰逑遒楸赇虬蚯蝤裘糗鳅鼽","qu":"趋区蛆曲躯屈驱渠取娶龋趣去诎劬蕖蘧岖衢阒璩觑氍朐祛磲鸲癯蛐蠼麴瞿黢","quan":"圈颧权醛泉全痊拳犬券劝诠荃犭悛绻辁畎铨蜷筌鬈","que":"缺瘸却鹊榷确雀阕阙悫","qun":"裙群逡","ran":"然燃冉染苒蚺髯","rang":"瓤壤攘嚷让禳穰","rao":"饶扰绕荛娆桡","re":"惹热","ren":"壬仁人忍韧任认刃妊纫亻仞荏葚饪轫稔衽","reng":"扔仍","ri":"日","rong":"戎茸蓉荣融熔溶容绒冗嵘狨榕肜蝾","rou":"揉柔肉糅蹂鞣","ru":"茹蠕儒孺如辱乳汝入褥蓐薷嚅洳溽濡缛铷襦颥","rui":"蕊瑞锐芮蕤枘睿蚋","ruo":"若弱偌箬","sa":"撒洒萨卅仨挲脎飒","sai":"腮鳃塞赛噻","san":"三叁伞散馓毵糁","sang":"桑嗓丧搡磉颡","sao":"搔骚扫嫂埽缫臊瘙鳋","se":"瑟色涩啬铯穑","sen":"森","seng":"僧","sha":"莎砂杀刹沙纱傻啥煞厦唼歃铩痧裟霎鲨","shai":"筛晒酾","shan":"珊苫杉山删煽衫闪陕擅赡膳善汕扇缮剡讪鄯埏芟彡潸姗嬗骟膻钐疝蟮舢跚鳝","shang":"墒伤商赏晌上尚裳垧绱殇熵觞","shao":"梢捎稍烧芍勺韶少哨邵绍劭苕潲蛸筲艄","she":"奢赊蛇舌舍赦摄射慑涉社设厍佘猞滠歙畲麝","shen":"砷申呻伸身深娠绅神沈审婶甚肾慎渗什诜谂莘哂渖椹胂矧蜃","sheng":"声生甥牲升绳省盛剩胜圣嵊眚笙","shou":"收手首守寿授售受瘦兽扌狩绶艏","shu":"蔬枢梳殊抒输叔舒淑疏书赎孰熟薯暑曙署蜀黍鼠属术述树束戍竖墅庶数漱恕倏塾菽摅沭澍姝纾毹腧殳秫","shuai":"摔衰甩帅蟀","shuang":"霜双爽孀","shui":"谁水睡税氵","shun":"吮瞬顺舜","shuo":"说硕朔烁蒴搠妁槊铄","si":"斯撕嘶思私司丝死肆寺嗣四饲巳厮兕厶咝汜泗澌姒驷纟缌祀锶鸶耜蛳笥","song":"松耸怂颂送宋讼诵凇菘崧嵩忪悚淞竦","sou":"搜艘擞嗽叟薮嗖嗾馊溲飕瞍锼螋","su":"苏酥俗素速粟僳塑溯宿诉肃夙谡蔌嗉愫涑簌觫稣","suan":"酸蒜算狻","sui":"虽隋随绥髓碎岁穗遂隧祟谇荽濉邃燧眭睢","sun":"孙损笋荪狲飧榫隼","suo":"蓑梭唆缩琐索锁所唢嗦嗍娑桫睃羧","ta":"塌他它她塔獭挞蹋踏闼溻遢榻铊趿鳎","tai":"胎苔抬台泰酞太态汰邰薹肽炱钛跆鲐","tan":"坍摊贪瘫滩坛檀痰潭谭谈坦毯袒碳探叹炭郯昙忐钽锬覃","tang":"汤塘搪堂棠膛唐糖倘躺淌趟烫傥帑饧溏瑭樘铴镗耥螗螳羰醣","tao":"掏涛滔绦萄桃逃淘陶讨套鼗啕洮韬饕","te":"特忒忑慝铽","teng":"藤腾疼誊滕","ti":"梯剔踢锑提题蹄啼体替嚏惕涕剃屉倜荑悌逖绨缇鹈裼醍稊","tian":"天添填田甜恬舔腆掭忝阗殄畋","tiao":"挑条迢眺跳佻祧窕蜩笤粜龆鲦髫","tie":"贴铁帖萜餮","ting":"厅听烃汀廷停亭庭挺艇莛葶婷梃町蜓霆","tong":"通桐酮瞳同铜彤童桶捅筒统痛佟僮仝茼嗵恸潼砼","tou":"偷投头透亠钭骰","tu":"凸秃突图徒途涂屠土吐兔堍荼菟钍酴","tuan":"湍团抟彖疃","tui":"推颓腿蜕褪退煺","tuo":"拖托脱鸵陀驮驼椭妥拓唾乇佗坨庹沲沱柝橐砣箨酡跎鼍","wa":"挖哇蛙洼娃瓦袜佤娲腽","wai":"歪外崴","wan":"豌弯湾玩顽丸烷完碗挽晚皖惋宛婉万腕剜芄菀纨绾琬脘畹蜿","wang":"汪王亡枉网往旺望忘妄罔惘辋魍","wei":"威巍微危韦违桅围唯惟为潍维苇萎委伟伪尾纬未蔚味畏胃喂魏位渭谓尉慰卫偎诿隈圩葳薇囗帏帷嵬猥猬闱沩洧涠逶娓玮韪軎炜煨痿艉鲔","wen":"瘟温蚊文闻纹吻稳紊问刎阌汶玟璺雯問","weng":"嗡翁瓮蓊蕹","wo":"挝蜗涡窝我斡卧握沃倭莴幄渥肟硪龌","wu":"巫呜钨乌污诬屋无芜梧吾吴毋武五捂午舞伍侮坞戊雾晤物勿务悟误兀仵阢邬圬芴呒唔庑怃忤浯寤迕妩婺骛杌牾焐鹉鹜痦蜈鋈鼯","xi":"昔熙析西硒矽晰嘻吸锡牺稀息希悉膝夕惜熄烯溪汐犀檄袭席习媳喜铣洗系隙戏细僖兮隰郗菥葸蓰奚唏徙饩阋浠淅屣嬉玺樨曦觋欷熹禊禧皙穸蜥螅蟋舄舾羲粞翕醯鼷","xia":"瞎虾匣霞辖暇峡侠狭下夏吓狎遐瑕柙硖罅黠","xian":"掀锨先仙鲜纤咸贤衔舷闲涎弦嫌显险现献县腺馅羡宪陷限线冼苋莶藓岘猃暹娴氙燹祆鹇痫蚬筅籼酰跣跹霰","xiang":"相厢镶香箱襄湘乡翔祥详想响享项巷橡像向象芗葙饷庠骧缃蟓鲞飨","xiao":"萧硝霄哮嚣销消宵淆晓小孝校肖啸笑效哓崤潇逍骁绡枭枵筱箫魈","xue":"削靴薛学穴雪血谑泶踅鳕","xie":"楔些歇蝎鞋协挟携邪斜胁谐写械卸蟹懈泄泻谢屑偕亵勰燮薤撷獬廨渫瀣邂绁缬榭榍躞","xin":"薪芯锌欣辛新忻心信衅囟馨忄昕歆鑫","xing":"星腥猩惺兴刑型形邢行醒幸杏性姓陉荇荥擤悻硎","xiong":"兄凶胸匈汹雄熊","xiu":"休修羞朽嗅锈秀袖绣咻岫馐庥溴鸺貅髹","xu":"墟戌需虚嘘须徐许蓄酗叙旭序恤絮婿绪续吁诩勖蓿洫溆顼栩煦盱胥糈醑","xuan":"轩喧宣悬旋玄选癣眩绚儇谖萱揎泫渲漩璇楦暄炫煊碹铉镟痃","xun":"勋熏循旬询寻驯巡殉汛训讯逊迅巽埙荀荨蕈薰峋徇獯恂洵浔曛窨醺鲟","ya":"压押鸦鸭呀丫芽牙蚜崖衙涯雅哑亚讶轧伢垭揠吖岈迓娅琊桠氩砑睚痖","yan":"焉咽阉烟淹盐严研蜒岩延言颜阎炎沿奄掩眼衍演艳堰燕厌砚雁唁彦焰宴谚验厣赝俨偃兖讠谳郾鄢芫菸崦恹闫湮滟妍嫣琰檐晏胭腌焱罨筵酽魇餍鼹鷃","yang":"殃央鸯秧杨扬佯疡羊洋阳氧仰痒养样漾徉怏泱炀烊恙蛘鞅瀁飏","yao":"邀腰妖瑶摇尧遥窑谣姚咬舀药要耀钥夭爻吆崾徭幺珧杳轺曜肴鹞窈繇鳐飖","ye":"椰噎耶爷野冶也页掖业叶曳腋夜液靥谒邺揶晔烨铘","yi":"一壹医揖铱依伊衣颐夷遗移仪胰疑沂宜姨彝椅蚁倚已乙矣以艺抑易邑屹亿役臆逸肄疫亦裔意毅忆义益溢诣议谊译异翼翌绎刈劓佚佾诒圯埸懿苡薏弈奕挹弋呓咦咿噫峄嶷猗饴怿怡悒漪迤驿缢殪轶贻欹旖熠眙钇镒镱痍瘗癔翊衤蜴舣羿翳酏黟","yin":"茵荫因殷音阴姻吟银淫寅饮尹引隐印胤鄞廴垠堙茚吲喑狺夤洇氤铟瘾蚓霪","ying":"英樱婴鹰应缨莹萤营荧蝇迎赢盈影颖硬映嬴郢茔莺萦蓥撄嘤膺滢潆瀛瑛璎楹媵鹦瘿颍罂","yong":"拥佣臃痈庸雍踊蛹咏泳涌永恿勇用俑壅墉喁慵邕镛甬鳙饔","you":"幽优悠忧尤由邮铀犹油游酉有友右佑釉诱又幼卣攸侑莠莜莸尢呦囿宥柚猷牖铕疣蚰蚴蝣鱿黝鼬","yu":"迂淤于盂榆虞愚舆余俞逾鱼愉渝渔隅予娱雨与屿禹宇语羽玉域芋郁遇喻峪御愈欲狱育誉浴寓裕预豫驭禺毓伛俣谀谕萸蓣揄圄圉嵛狳饫馀庾阈鬻妪妤纡瑜昱觎腴欤於煜燠肀聿钰鹆鹬瘐瘀窬窳蜮蝓竽臾舁雩龉","yuan":"鸳渊冤元垣袁原援辕园员圆猿源缘远苑愿怨院垸塬掾沅媛瑗橼爰眢鸢螈箢鼋","yue":"曰约越跃岳粤月悦阅龠瀹樾刖钺","yun":"耘云郧匀陨允运蕴酝晕韵孕郓芸狁恽愠纭韫殒昀氲熨筠","za":"匝砸杂咋拶咂","zai":"栽哉灾宰载再在仔崽甾","zan":"咱攒暂赞瓒昝簪糌趱錾","zao":"遭糟凿藻枣早澡蚤躁噪造皂灶燥唣","ze":"责择则泽仄赜啧帻迮昃笮箦舴","zei":"贼","zen":"怎谮","zeng":"增憎赠缯甑罾锃","zha":"扎喳渣札铡闸眨栅榨乍炸诈柞揸吒咤哳楂砟痄蚱齄","zhan":"瞻毡詹粘沾盏斩崭展蘸栈占战站湛绽谵搌旃","zhao":"招昭找沼赵照罩兆肇召爪诏啁棹钊笊","zhe":"遮折哲蛰辙者锗蔗这浙着谪摺柘辄磔鹧褶蜇赭","zhen":"珍斟真甄砧臻贞针侦枕疹诊震振镇阵帧圳蓁浈缜桢榛轸赈胗朕祯畛稹鸩箴","zheng":"蒸挣睁征狰争怔整拯正政症郑证诤峥徵钲铮筝","zhi":"芝枝支吱蜘知肢脂汁之织职直植殖执值侄址指止趾只旨纸志挚掷至致置帜峙制智秩稚质炙痔滞治窒卮陟郅埴芷摭帙夂忮彘咫骘栉枳栀桎轵轾贽胝膣祉祗黹雉鸷痣蛭絷酯跖踬踯豸觯","zhong":"中盅忠钟衷终种肿重仲众冢锺螽舯踵","zhou":"舟周州洲诌粥轴肘帚咒皱宙昼骤荮妯纣绉胄籀酎","zhu":"珠株蛛朱猪诸诛逐竹烛煮拄瞩嘱主著柱助蛀贮铸筑住注祝驻丶伫侏邾苎茱洙渚潴杼槠橥炷铢疰瘃竺箸舳翥躅麈","zhuan":"专砖转撰赚篆啭馔颛","zhuang":"桩庄装妆撞壮状","zhui":"锥追赘坠缀惴骓缒隹","zhun":"谆准肫窀","zhuo":"捉拙卓桌茁酌啄灼浊倬诼擢浞涿濯禚斫镯","zuo":"琢昨左佐做作坐座阼唑怍胙祚","zi":"兹咨资姿滋淄孜紫籽滓子自渍字谘嵫姊孳缁梓辎赀恣眦锱秭耔笫粢趑觜訾龇鲻髭","zong":"鬃棕踪宗综总纵偬腙粽","zou":"邹走奏揍诹陬鄹驺楱鲰","zu":"租足卒族祖诅阻组俎镞","zui":"嘴醉最罪蕞","zun":"尊遵撙樽鳟","cen":"岑涔"};
+
+/* ============ 诗词 ============ */
+const POEMS = [
+/* —— 青年时代 —— */
+{t:"儿歌·应舞狮",d:"1902年正月",p:"youth",g:"杂言诗",
+ n:"八岁看舞狮时口占，现存最早的诗作。",
+ pub:"据韶山乡邻回忆整理，收入《毛泽东诗词全编鉴赏》；1936年与斯诺谈话时曾自述幼时爱看舞狮。",
+ bg:"1902年春节，八岁的毛泽东随母亲到湘乡外婆家，看人舞狮。他即兴念出这四句：狮子眼睛鼓鼓，菜里煮着豆腐，酒要热些烧，肉要烂些煮。说的全是湘中过年的吃食，是他现存最早的诗。",
+ b:["狮子眼鼓鼓，擦菜子煮豆腐。","酒放热些烧，肉放烂些煮。"],
+ h:["狮子眼鼓鼓，擦菜子煮豆腐"]},
+
+{t:"五古·咏井",d:"1906年秋",p:"youth",g:"五古",
+ n:"咏私塾天井，以井中小鱼自况。",
+ pub:"又题《五古·吟天井》，见《毛泽东诗词全编鉴赏》；为少年时在韶山井湾里私塾所作。",
+ bg:"1906年秋，十三岁的毛泽东在韶山井湾里私塾读书。塾师毛宇居有事外出，嘱学生不得出门，他偏在院里读诗。回来后被罚作诗，他以院中天井为题，六句立就：小鱼困在方井里，只喝井水，永远养不大——正是他后来要出乡关的心事的雏形。",
+ b:["天井四四方，周围是高墙。","清清见卵石，小鱼囿中央。","只喝井里水，永远养不长。"],
+ h:["只喝井里水，永远养不长"]},
+
+{t:"五古·咏指甲花",w:"传抄",d:"1907年夏",p:"youth",g:"五古",
+ n:"咏指甲花，托物言志。",
+ pub:"见韶山毛泽东同志纪念馆陈列及多种毛泽东诗词合集。",
+ bg:"少年时在韶山私塾读书，塾师课以咏花。众花争春，指甲花（凤仙）偏在炎夏独开，叶小枝弱而花色鲜明。末联以陶渊明爱菊、周敦颐爱莲作陪，说自己取它“志更坚”。",
+ b:["百花皆竞春，指甲独静眠。","春季叶始生，炎夏花正鲜。","叶小枝又弱，种类多且妍。","万草披日出，惟婢傲火天。","渊明独爱菊，敦颐好青莲。","我独爱指甲，取其志更坚。"],
+ h:["我独爱指甲，取其志更坚"]},
+
+{t:"杂言诗·耕田乐",w:"传抄",d:"1907年",p:"youth",g:"杂言诗",
+ n:"半耕半读的自述。",
+ pub:"见韶山毛泽东同志纪念馆陈列及多种毛泽东诗词合集。",
+ bg:"辍学在家务农期间所作。白天随长工下田，夜里在油灯下读书，自谓“农事毕，读书甚馨香”。末句“坐待时机自主张”，可见少年心事。",
+ b:["耕田乐，天天有事做。","近冲一墩田，近水再墩望。","多年副产积满仓。","农事毕，读书甚馨香。","坐待时机自主张。"],
+ h:["农事毕，读书甚馨香"]},
+
+{t:"七绝·呈父亲",w:"改作",d:"1910年秋",p:"youth",g:"七绝",
+ n:"离家赴湘乡东山高等小学堂，抄改日本诗留赠父亲。",
+ pub:"收入《毛泽东诗词全编鉴赏》（2017年增订本）。",
+ bg:"1910年秋，十七岁的毛泽东说服父亲，离开韶山去湘乡县立东山高等小学堂读书。临行前他抄了一首日本诗留给父亲，把“男儿”改为“孩儿”、把“死不还”改为“誓不还”，既合父子之情，也避开了父亲忌讳的“死”字。这是现存他最早的诗作之一。",
+ b:["孩儿立志出乡关，学不成名誓不还。","埋骨何须桑梓地，人生无处不青山。"],
+ h:["埋骨何须桑梓地，人生无处不青山"]},
+
+{t:"七绝·咏蛙",w:"存疑",d:"1910年秋",p:"youth",g:"七绝",
+ n:"借蛙自况，少年气盛之作。",
+ pub:"早年传诵之作，1936年与斯诺谈话中曾自述少时写过咏蛙诗；文本见多种毛泽东诗词选本，真伪考辨见《毛泽东诗词全编鉴赏》。",
+ bg:"1910年秋，毛泽东入湘乡东山高等小学堂前后，曾有咏蛙之作。诗以蛙自比：独坐池塘如虎踞，春来不先开口，哪个虫儿敢作声。气盛而近于狂，与他同时期“学不成名誓不还”的句子是一路。",
+ b:["独坐池塘如虎踞，绿荫树下养精神。","春来我不先开口，哪个虫儿敢作声？"],
+ h:["春来我不先开口，哪个虫儿敢作声"]},
+
+{t:"五古·挽易昌陶",d:"1915年6月",p:"youth",g:"五古",
+ n:"悼念病逝的同窗易昌陶，哀思中寄雪耻报国之志。",
+ pub:"原附于1915年6月25日致湘生信；后收入《毛泽东早期文稿》，并收入《毛泽东诗词集》副编。",
+ bg:"易昌陶与毛泽东同班同舍，品学兼优，1915年3月因肺结核病故。这时正值日本提出“二十一条”，校内编印《明耻篇》。毛泽东为追悼会写了挽联，又写这首挽诗寄给同学，把悼亡之痛与“东海有岛夷，北山尽仇怨”的国难并写在一起。",
+ b:["去去思君深，思君君不来。愁杀芳年友，悲叹有余哀。",
+    "衡阳雁声彻，湘滨春溜回。感物念所欢，踯躅南城隈。",
+    "城隈草萋萋，涔泪侵双题。采采余孤景，日落衡云西。",
+    "方期沆瀁游，零落匪所思。永诀从今始，午夜惊鸣鸡。",
+    "鸣鸡一声唱，汗漫东皋上。冉冉望君来，握手珠眶涨。",
+    "关山蹇骥足，飞飙拂灵帐。我怀郁如焚，放歌倚列嶂。",
+    "列嶂青且茜，愿言试长剑。东海有岛夷，北山尽仇怨。",
+    "荡涤谁氏子，安得辞浮贱。子期竟早亡，牙琴从此绝。",
+    "琴绝最伤情，朱华春不荣。后来有千日，谁与共平生？",
+    "望灵荐杯酒，惨淡看铭旌。惆怅中何寄，江天水一泓。"],
+ h:["东海有岛夷，北山尽仇怨"]},
+
+{t:"四言诗·《明耻篇》题志",d:"1915年夏",p:"youth",g:"四言诗",
+ n:"读《明耻篇》后题于册子封面，时值“五七”国耻。",
+ pub:"题于湖南省立第一师范学校刊印的《明耻篇》封面；收入《毛泽东早期文稿》。",
+ bg:"1915年1月，日本提出灭亡中国的“二十一条”，5月7日发出最后通牒，举国视为奇耻。一师学生集资刊印《明耻篇》揭露此事，毛泽东在封面上写下这四句。这是迄今所见最早的毛泽东诗词手迹。",
+ b:["五月七日，民国奇耻。","何以报仇？在我学子！"],
+ h:["何以报仇？在我学子"]},
+
+{t:"杂言诗·游泳启事",d:"1915年秋",p:"youth",g:"杂言诗",
+ n:"一师校园里的招友启事，骚体四言。",
+ pub:"1915年秋张贴于湖南省立第一师范学校，见《毛泽东早期文稿》相关记述，并收入《毛泽东诗词全编鉴赏》。",
+ bg:"1915年秋，毛泽东在长沙一师贴出一张《游泳启事》，邀同学同去湘江游泳：铁路之旁，水面汪洋，深浅合度，生命无妨。四言加“兮”字，是骚体的旧瓶，装的却是校园布告的新酒。",
+ b:["铁路之旁兮，水面汪洋。","深浅合度兮，生命无妨。","凡我同志兮，携手同行。","晚餐之后兮，游泳一场。"],
+ h:["凡我同志兮，携手同行"]},
+
+{t:"五律·朱张渡",w:"存疑",d:"1916年冬",p:"youth",g:"五律",
+ n:"与罗章龙同渡湘江、登岳麓。",
+ pub:"见多种毛泽东诗词合集；《毛泽东早期文稿》有相关记述。",
+ bg:"朱张渡在长沙城南，因朱熹、张栻往返讲学得名。1916年冬，毛泽东与罗章龙等渡湘江、游岳麓山，诗写层冰满汀、木落山空的冬景，末联追怀朱张旧事。",
+ b:["共泛朱张渡，层冰涨橘汀。","鸟啼枫径寂，木落翠微冥。","攀险呼俦侣，盘空识健翎。","赫曦联韵在，千载德犹馨。"]},
+
+{t:"七古·残句",d:"1917年",p:"youth",g:"七古",
+ n:"只存两句，气魄极大。",
+ pub:"见《毛泽东早期文稿》及多种诗词合集；原诗已佚。",
+ bg:"据罗章龙回忆，毛泽东青年时曾吟“自信人生二百年，会当水击三千里”，全诗未存，只留此两句。后来他写“到中流击水，浪遏飞舟”，意思相通。",
+ b:["自信人生二百年，","会当水击三千里。"],
+ h:["自信人生二百年，会当水击三千里"]},
+
+{t:"四言诗·奋斗",d:"1917—1918年",p:"youth",g:"四言诗",
+ n:"早年读书笔记中语，写与天、与地、与人奋斗的意志。",
+ pub:"见《毛泽东早期文稿》所收读书笔记与日记。",
+ bg:"在湖南一师求学时，毛泽东在《伦理学原理》批注和笔记中反复申说“奋斗”二字，主张人与天、地、社会相争而自强。这三句后来广为流传，成为他早年人生观的凝练表达。",
+ b:["与天奋斗，其乐无穷；","与地奋斗，其乐无穷；","与人奋斗，其乐无穷。"],
+ h:["与天奋斗，其乐无穷"]},
+
+{t:"七古·送纵宇一郎东行",d:"1918年4月",p:"youth",g:"七古",
+ n:"新民学会会员罗章龙（纵宇一郎）赴日留学，赋诗饯行。",
+ pub:"1979年《党史研究资料》第10期由罗章龙披露；收入《毛泽东诗词集》副编。",
+ bg:"1918年4月，新民学会在长沙成立，会员罗章龙随即决定赴日本留学。学会同人在北门外平浪宫聚餐饯行，毛泽东以“二十八画生”的笔名写下这首诗相赠，既叙别情，也以“鲲鹏击浪”相期许。",
+ b:["云开衡岳积阴止，天马凤凰春树里。",
+    "年少峥嵘屈贾才，山川奇气曾钟此。",
+    "君行吾为发浩歌，鲲鹏击浪从兹始。",
+    "洞庭湘水涨连天，艟艨巨舰直东指。",
+    "无端散出一天愁，幸被东风吹万里。",
+    "丈夫何事足萦怀，要将宇宙看稊米。",
+    "沧海横流安足虑，世事纷纭从君理。",
+    "管却自家身与心，胸中日月常新美。",
+    "名世于今五百年，诸公碌碌皆余子。",
+    "平浪宫前友谊多，崇明对马衣带水。",
+    "东瀛濯剑有书还，我返自崖君去矣。"],
+ h:["要将宇宙看稊米","胸中日月常新美"]},
+
+{t:"四言诗·祭母文",d:"1919年10月",p:"youth",g:"四言诗",
+ n:"母亲文素勤病逝，灵前所写，为其一生最长的诗作。",
+ pub:"抄件由表兄文运昌保存并提供；收入《毛泽东早期文稿》。",
+ bg:"1919年10月5日，毛泽东的母亲文素勤（人称文七妹）病逝，年五十三。毛泽东从长沙赶回韶山时，母亲已入殓两日。10月8日夜，他守在灵前写下这篇祭文，共九十七句、三百八十六字，叙母亲盛德，也写她“有志未伸”的遗憾。",
+ b:["呜呼吾母，遽然而死。寿五十三，生有七子。七子余三，即东民覃。其他不育，二女二男。",
+    "育吾兄弟，艰辛备历。摧折作磨，因此遘疾。中间万万，皆伤心史。不忍卒书，待徐温吐。",
+    "今则欲言，只有两端：一则盛德，一则恨偏。",
+    "吾母高风，首推博爱。远近亲疏，一皆覆载。恺恻慈祥，感动庶汇。爱力所及，原本真诚。",
+    "不作诳言，不存欺心。整饬成性，一丝不诡。手泽所经，皆有条理。头脑精密，劈理分情。",
+    "事无遗算，物无遁形。洁净之风，传遍戚里。不染一尘，身心表里。五德荦荦，乃其大端。",
+    "合其人格，如在上焉。恨偏所在，三纲之末。有志未伸，有求不获。精神痛苦，以此为卓。",
+    "天乎人欤？倾地一角。次则儿辈，育之成行。如果未熟，介在青黄。病时揽手，酸心结肠。",
+    "但呼儿辈，各务为良。又次所怀，好亲至爱。或属素恩，或多劳瘁。大小亲疏，均待报赉。",
+    "总兹所述，盛德所辉。必秉悃忱，则效不违。致于所恨，必补遗缺。念兹在兹，此心不越。",
+    "养育深恩，春晖朝霭。报之何时？精禽大海。",
+    "呜呼吾母，母终未死。躯壳虽隳，灵则万古。有生一日，皆报恩时。有生一日，皆伴亲时。",
+    "今也言长，时则苦短。惟挈大端，置其粗浅。此时家奠，尽此一觞。后有言陈，与日俱长。尚飨！"],
+ h:["养育深恩，春晖朝霭","有生一日，皆报恩时"]},
+
+{t:"归国谣·今宵月",w:"实为黄兴词",d:"1919年",p:"youth",g:"词",
+ n:"早年词稿，写月下行役、鸡声马嘶的别情。",
+ pub:"长期以抄件流传，收入《毛泽东诗词全编鉴赏》；系年有1918、1919两说。",
+ bg:"这是毛泽东早年的一首词稿，写月色照彻天涯、清溪向滩、长亭人语将白的行役之境，与他后来的豪放一路迥然不同。原无题，以词牌名篇；因系年与真伪曾有讨论，学界至今仍以“早期词稿”视之。",
+ b:["今宵月，直把天涯都照彻。清光不令青山失，清溪却向青滩泄。",
+    "鸡声歇，马嘶人语长亭白。"]},
+
+{t:"虞美人·枕上",d:"1921年",p:"youth",g:"词",
+ n:"婚后别离，夜不能寐，为杨开慧而作，属早期词稿。",
+ pub:"1961年书赠卫士张仙朋；后收入《毛泽东诗词集》副编。",
+ bg:"1920年冬毛泽东与杨开慧结婚，次年春夏间外出考察、奔波于长沙与外地，聚少离多。这首词写夜深难眠、披衣数星的思念，是他留存最早的词作，生前未公开发表。",
+ b:["堆来枕上愁何状，江海翻波浪。夜长天色总难明，寂寞披衣起坐数寒星。",
+    "晓来百念都灰尽，剩有离人影。一钩残月向西流，对此不抛眼泪也无由。"]},
+
+{t:"贺新郎·别友",d:"1923年12月",p:"youth",g:"词",
+ n:"与杨开慧离别之作，身后始公开发表。",
+ pub:"1978年9月9日《人民日报》首次发表；收入《毛泽东诗词集》正编。",
+ bg:"1923年底，毛泽东奉中央之命离长沙赴上海，再转广州参加国民党一大。幼子刚满月，杨开慧携家累不能同行。词写汽笛催人、天涯孤旅的别情，末句“重比翼，和云翥”又作壮语。",
+ b:["挥手从兹去。更那堪凄然相向，苦情重诉。眼角眉梢都似恨，热泪欲零还住。知误会前番书语。过眼滔滔云共雾，算人间知己吾和汝。人有病，天知否？",
+    "今朝霜重东门路。照横塘半天残月，凄清如许。汽笛一声肠已断，从此天涯孤旅。凭割断愁丝恨缕。要似昆仑崩绝壁，又恰像台风扫寰宇。重比翼，和云翥。"],
+ h:["算人间知己吾和汝","重比翼，和云翥"]},
+
+/* —— 井冈山 —— */
+{t:"沁园春·长沙",d:"1925年秋",p:"jinggang",g:"词",
+ n:"重游橘子洲，忆同学少年，问“谁主沉浮”。",
+ pub:"最早见于萧三《毛泽东的青少年时代》（1949）；《诗刊》1957年1月号《旧体诗词十八首》刊出。",
+ bg:"1925年秋，毛泽东自韶山养病后赴广州，途经长沙，重游橘子洲。面对湘江秋色，回想一师时期与同学“指点江山”的岁月，写下这首词。“问苍茫大地，谁主沉浮”一問，正是他当时心境的写照。",
+ b:["独立寒秋，湘江北去，橘子洲头。看万山红遍，层林尽染；漫江碧透，百舸争流。鹰击长空，鱼翔浅底，万类霜天竞自由。怅寥廓，问苍茫大地，谁主沉浮？",
+    "携来百侣曾游。忆往昔峥嵘岁月稠。恰同学少年，风华正茂；书生意气，挥斥方遒。指点江山，激扬文字，粪土当年万户侯。曾记否，到中流击水，浪遏飞舟？"],
+ h:["问苍茫大地，谁主沉浮","到中流击水，浪遏飞舟"]},
+
+{t:"菩萨蛮·黄鹤楼",d:"1927年春",p:"jinggang",g:"词",
+ n:"大革命危急之际登黄鹤楼，心潮逐浪。",
+ pub:"《诗刊》1957年1月号《旧体诗词十八首》首次披露。",
+ bg:"1927年春，北伐军进抵长江，国共合作却已濒于破裂。毛泽东在武汉登黄鹤楼，眼见“烟雨莽苍苍”，写下“心潮逐浪高”。同年春夏，大革命失败，他随即在八七会议上提出“枪杆子里面出政权”。",
+ b:["茫茫九派流中国，沉沉一线穿南北。烟雨莽苍苍，龟蛇锁大江。",
+    "黄鹤知何去？剩有游人处。把酒酹滔滔，心潮逐浪高！"],
+ h:["把酒酹滔滔，心潮逐浪高"]},
+
+{t:"西江月·秋收起义",d:"1927年9月",p:"jinggang",g:"词",
+ n:"秋收起义后作，写工农武装初起之势。",
+ pub:"《诗刊》1957年1月号《旧体诗词十八首》刊出。",
+ bg:"1927年9月，毛泽东按八七会议部署在湘赣边界发动秋收起义，部队打出“工农革命军”旗号。起义受挫后转兵井冈山，开辟农村根据地。这首词即写起义发动时的声势，“霹雳一声暴动”。",
+ b:["军叫工农革命，旗号镰刀斧头。匡庐一带不停留，要向潇湘直进。",
+    "地主重重压迫，农民个个同仇。秋收时节暮云愁，霹雳一声暴动。"],
+ h:["秋收时节暮云愁，霹雳一声暴动"]},
+
+{t:"西江月·井冈山",d:"1928年秋",p:"jinggang",g:"词",
+ n:"黄洋界保卫战获胜后作。",
+ pub:"1948年7月《知识》杂志首次披露；《诗刊》1957年1月号刊出。",
+ bg:"1928年8月，湘赣两省敌军乘红军主力外出，进犯井冈山黄洋界。留守部队不足一营，凭险固守，以一门迫击炮轰退敌军。毛泽东回山后作此词，“敌军围困万千重，我自岿然不动”即写此役。",
+ b:["山下旌旗在望，山头鼓角相闻。敌军围困万千重，我自岿然不动。",
+    "早已森严壁垒，更加众志成城。黄洋界上炮声隆，报道敌军宵遁。"],
+ h:["敌军围困万千重，我自岿然不动"]},
+
+{t:"清平乐·蒋桂战争",d:"1929年秋",p:"jinggang",g:"词",
+ n:"蒋桂军阀混战，红军趁势进军闽西。",
+ pub:"《人民文学》1962年5月号《词六首》首次发表。",
+ bg:"1929年3月，蒋介石与桂系军阀开战，南方各派混战。红四军趁机由赣南入闽西，三打龙岩，发动群众分田。词的上阕写军阀混战给人民带来的怨苦，下阕写红军“分田分地真忙”。",
+ b:["风云突变，军阀重开战。洒向人间都是怨，一枕黄粱再现。",
+    "红旗跃过汀江，直下龙岩上杭。收拾金瓯一片，分田分地真忙。"],
+ h:["收拾金瓯一片，分田分地真忙"]},
+
+{t:"采桑子·重阳",d:"1929年10月",p:"jinggang",g:"词",
+ n:"重阳登临，身处逆境而豪气不减。",
+ pub:"《人民文学》1962年5月号《词六首》首次发表。",
+ bg:"1929年秋，毛泽东在红四军内部意见分歧中被迫离开前委，到闽西上杭一带养病。重阳节登临江楼，见战地菊花盛开，写下“人生易老天难老”“战地黄花分外香”。逆境之中，笔调仍见开阔。",
+ b:["人生易老天难老，岁岁重阳。今又重阳，战地黄花分外香。",
+    "一年一度秋风劲，不似春光。胜似春光，寥廓江天万里霜。"],
+ h:["战地黄花分外香","寥廓江天万里霜"]},
+
+{t:"如梦令·元旦",d:"1930年1月",p:"jinggang",g:"词",
+ n:"红军自闽西向赣南转移，行军途中作。",
+ pub:"1956年8月《中学生》杂志由谢觉哉撰文披露，题作《宁化途中》；《诗刊》1957年1月号刊出。",
+ bg:"1929年底古田会议后，红四军为打破三省“会剿”，由闽西向赣南转移。1930年元旦前后，部队经宁化、清流、归化，走山间小路直指武夷山下。词写行军之艰与红旗如画的景象。",
+ b:["宁化、清流、归化，路隘林深苔滑。今日向何方？直指武夷山下。山下山下，风展红旗如画。"],
+ h:["山下山下，风展红旗如画"]},
+
+{t:"减字木兰花·广昌路上",d:"1930年2月",p:"jinggang",g:"词",
+ n:"雪中行军，十万工农下吉安。",
+ pub:"《人民文学》1962年5月号《词六首》首次发表。",
+ bg:"1930年2月，红四军由闽西回师赣南，冒着大雪向吉安进军，准备夺取这座赣西重镇。词写“漫天皆白”中的行军，红旗穿过险关，末句“十万工农下吉安”气象开阔。",
+ b:["漫天皆白，雪里行军情更迫。头上高山，风卷红旗过大关。",
+    "此行何去？赣江风雪迷漫处。命令昨颁，十万工农下吉安。"],
+ h:["头上高山，风卷红旗过大关"]},
+
+{t:"蝶恋花·从汀州向长沙",d:"1930年7月",p:"jinggang",g:"词",
+ n:"红军由闽西向长沙进军途中作。",
+ pub:"《人民文学》1962年5月号《词六首》首次发表。",
+ bg:"1930年6月，李立三主持中央工作，命红军攻打大城市。毛泽东、朱德率红一军团由汀州北上，一度逼近长沙。词中“百万工农齐踊跃”写声势，也写他对当时路线并不完全赞同的复杂心情。",
+ b:["六月天兵征腐恶，万丈长缨要把鲲鹏缚。赣水那边红一角，偏师借重黄公略。",
+    "百万工农齐踊跃，席卷江西直捣湘和鄂。国际悲歌歌一曲，狂飙为我从天落。"],
+ h:["狂飙为我从天落"]},
+
+{t:"渔家傲·反第一次大“围剿”",d:"1931年春",p:"jinggang",g:"词",
+ n:"龙冈大捷，活捉张辉瓒。",
+ pub:"《人民文学》1962年5月号《词六首》首次发表。",
+ bg:"1930年冬，国民党军十万余人“围剿”中央苏区。红军在龙冈设伏，全歼第十八师，活捉师长张辉瓒。毛泽东作此词纪胜；下阕写到敌军再度增兵，而“唤起工农千百万”才是根本。",
+ b:["万木霜天红烂漫，天兵怒气冲霄汉。雾满龙冈千嶂暗，齐声唤，前头捉了张辉瓒。",
+    "二十万军重入赣，风烟滚滚来天半。唤起工农千百万，同心干，不周山下红旗乱。"],
+ h:["唤起工农千百万，同心干"]},
+
+{t:"渔家傲·反第二次大“围剿”",d:"1931年夏",p:"jinggang",g:"词",
+ n:"十五日驱七百里，横扫千军如卷席。",
+ pub:"《人民文学》1962年5月号《词六首》首次发表。",
+ bg:"1931年5月，国民党军二十万再犯中央苏区。红军采取“诱敌深入、集中兵力、各个击破”的战法，从富田打起，十五日内横扫七百里，五战五捷，粉碎第二次“围剿”。",
+ b:["白云山头云欲立，白云山下呼声急，枯木朽株齐努力。枪林逼，飞将军自重霄入。",
+    "七百里驱十五日，赣水苍茫闽山碧，横扫千军如卷席。有人泣，为营步步嗟何及！"],
+ h:["横扫千军如卷席"]},
+
+{t:"菩萨蛮·大柏地",d:"1933年夏",p:"jinggang",g:"词",
+ n:"重过当年鏖战之地，雨霁斜阳。",
+ pub:"《诗刊》1957年1月号《旧体诗词十八首》首次披露。",
+ bg:"1929年2月，红军在大柏地打了离开井冈山后的第一个胜仗，扭转了被动局面。1933年夏，毛泽东被排挤出军事指挥，途经大柏地，见前村壁上弹洞犹存，写下“装点此关山，今朝更好看”。",
+ b:["赤橙黄绿青蓝紫，谁持彩练当空舞？雨后复斜阳，关山阵阵苍。",
+    "当年鏖战急，弹洞前村壁。装点此关山，今朝更好看。"],
+ h:["装点此关山，今朝更好看"]},
+
+{t:"清平乐·会昌",d:"1934年夏",p:"jinggang",g:"词",
+ n:"会昌城外登高远眺，“风景这边独好”。",
+ pub:"《诗刊》1957年1月号《旧体诗词十八首》首次披露。",
+ bg:"1934年夏，第五次反“围剿”已成败局，毛泽东在会昌“养病”，实际被排除在决策之外。他登上会昌城外高峰，写下“踏遍青山人未老，风景这边独好”。这是他中央苏区时期的最后一首词，数月后长征开始。",
+ b:["东方欲晓，莫道君行早。踏遍青山人未老，风景这边独好。",
+    "会昌城外高峰，颠连直接东溟。战士指看南粤，更加郁郁葱葱。"],
+ h:["踏遍青山人未老，风景这边独好"]},
+
+/* —— 长征 —— */
+{t:"十六字令三首",d:"1934—1935年",p:"longmarch",g:"词",
+ n:"长征途中咏山，三首各写一境。",
+ pub:"《诗刊》1957年1月号《旧体诗词十八首》首次披露。",
+ bg:"湘江之战后红军损失过半，被迫改向贵州。一路都是山：越城岭、苗岭、娄山、乌蒙。三首小令各写山之险、之动、之坚，“离天三尺三”“赖以拄其间”，实写红军处境，也写红军气骨。",
+ b:["山，快马加鞭未下鞍。惊回首，离天三尺三。",
+    "山，倒海翻江卷巨澜。奔腾急，万马战犹酣。",
+    "山，刺破青天锷未残。天欲堕，赖以拄其间。"],
+ h:["惊回首，离天三尺三"]},
+
+{t:"忆秦娥·娄山关",d:"1935年2月",p:"longmarch",g:"词",
+ n:"娄山关激战之后，霜晨残阳，苍山如海。",
+ pub:"《诗刊》1957年1月号《旧体诗词十八首》首次披露。",
+ bg:"遵义会议后，红军二渡赤水，回师黔北。1935年2月，彭德怀部强攻娄山关，再占遵义，取得长征以来最大的一次胜利。毛泽东后来批注：“万里长征，千回百折，顺利少于困难不知有多少倍，心情是沉郁的。”",
+ b:["西风烈，长空雁叫霜晨月。霜晨月，马蹄声碎，喇叭声咽。",
+    "雄关漫道真如铁，而今迈步从头越。从头越，苍山如海，残阳如血。"],
+ h:["雄关漫道真如铁，而今迈步从头越","苍山如海，残阳如血"]},
+
+{t:"七律·长征",d:"1935年10月",p:"longmarch",g:"七律",
+ n:"长征胜利在望，写二万五千里征程。",
+ pub:"最早由斯诺披露于《红星照耀中国》（1937年伦敦版）与《外国记者西北印象记》（1937）；《诗刊》1957年1月号刊出。",
+ bg:"1935年9月，红军越过岷山，到达甘南。毛泽东在通渭县城的干部会上朗诵了这首诗，10月定稿。全诗把五岭、乌蒙、金沙江、大渡河、岷山串成一线，写两万五千里的艰难与“尽开颜”的欣喜。",
+ b:["红军不怕远征难，万水千山只等闲。",
+    "五岭逶迤腾细浪，乌蒙磅礴走泥丸。",
+    "金沙水拍云崖暖，大渡桥横铁索寒。",
+    "更喜岷山千里雪，三军过后尽开颜。"],
+ h:["红军不怕远征难，万水千山只等闲"]},
+
+{t:"念奴娇·昆仑",d:"1935年10月",p:"longmarch",g:"词",
+ n:"咏昆仑而寄“环球同此凉热”之愿。",
+ pub:"《诗刊》1957年1月号《旧体诗词十八首》首次披露。",
+ bg:"长征途中翻越岷山，远望昆仑横亘天际。毛泽东后来批注此词的主题是“反帝国主义”，末句“太平世界，环球同此凉热”写的是他对世界的想象：不要这高、不要这多雪，把昆仑裁为三截分赠欧美东国。",
+ b:["横空出世，莽昆仑，阅尽人间春色。飞起玉龙三百万，搅得周天寒彻。夏日消溶，江河横溢，人或为鱼鳖。千秋功罪，谁人曾与评说？",
+    "而今我谓昆仑：不要这高，不要这多雪。安得倚天抽宝剑，把汝裁为三截？一截遗欧，一截赠美，一截还东国。太平世界，环球同此凉热。"],
+ h:["太平世界，环球同此凉热"]},
+
+{t:"清平乐·六盘山",d:"1935年10月",p:"longmarch",g:"词",
+ n:"翻越六盘山，长征最后一座高山。",
+ pub:"1941年12月《奔流新集之二·横眉》最早披露；《诗刊》1957年1月号刊出。",
+ bg:"1935年10月7日，红军翻越长征途中最后一座高山六盘山，随后到达陕北。毛泽东在山上远望南飞雁，写下“不到长城非好汉”。此后红军在吴起镇击退追敌，长征结束。",
+ b:["天高云淡，望断南飞雁。不到长城非好汉，屈指行程二万。",
+    "六盘山上高峰，红旗漫卷西风。今日长缨在手，何时缚住苍龙？"],
+ h:["不到长城非好汉，屈指行程二万"]},
+
+{t:"六言诗·给彭德怀同志",d:"1935年10月",p:"longmarch",g:"六言诗",
+ n:"吴起镇战斗后赠彭德怀。",
+ pub:"1947年8月1日《战友报》最早传抄发表；1957年4月《解放军文艺》刊出；收入《毛泽东诗词集》副编。",
+ bg:"1935年10月21日，红军在吴起镇附近击溃尾追的国民党骑兵两千余人。战斗结束，毛泽东写下这首诗赠彭德怀。彭德怀把末句改为“唯我英勇红军”，将诗退还。",
+ b:["山高路远坑深，大军纵横驰奔。","谁敢横刀立马？唯我彭大将军！"],
+ h:["谁敢横刀立马？唯我彭大将军"]},
+
+{t:"沁园春·雪",d:"1936年2月",p:"longmarch",g:"词",
+ n:"初到陕北，大雪中咏雪抒怀，评点千古。",
+ pub:"1945年11月14日重庆《新民报》副刊《西方夜谭》首次公开发表；《诗刊》1957年1月号刊出。",
+ bg:"1936年2月，红军东征渡黄河前，毛泽东在清涧袁家沟遇大雪，写成此词。1945年重庆谈判期间，他将此词书赠柳亚子，随后被报刊披露，轰动山城，柳亚子推为“千古绝唱”。",
+ b:["北国风光，千里冰封，万里雪飘。望长城内外，惟余莽莽；大河上下，顿失滔滔。山舞银蛇，原驰蜡象，欲与天公试比高。须晴日，看红装素裹，分外妖娆。",
+    "江山如此多娇，引无数英雄竞折腰。惜秦皇汉武，略输文采；唐宗宋祖，稍逊风骚。一代天骄，成吉思汗，只识弯弓射大雕。俱往矣，数风流人物，还看今朝。"],
+ h:["江山如此多娇，引无数英雄竞折腰","数风流人物，还看今朝"]},
+
+{t:"临江仙·给丁玲同志",d:"1936年12月",p:"longmarch",g:"词",
+ n:"丁玲抵达保安，赠词相迎。",
+ pub:"初刊于《新观察》；收入《毛泽东诗词集》副编。",
+ bg:"1936年11月，作家丁玲逃离南京抵达陕北保安，中共中央宣传部开会欢迎。毛泽东问她打算做什么，她说“当红军”，随即上前线。这首词写于此时，“昨天文小姐，今日武将军”即指她。",
+ b:["壁上红旗飘落照，西风漫卷孤城。保安人物一时新。洞中开宴会，招待出牢人。",
+    "纤笔一枝谁与似？三千毛瑟精兵。阵图开向陇山东。昨天文小姐，今日武将军。"],
+ h:["昨天文小姐，今日武将军"]},
+
+/* —— 延安与解放 —— */
+{t:"四言诗·祭黄帝陵",d:"1937年4月",p:"war",g:"四言诗",
+ n:"国共两党共祭黄帝陵，毛泽东撰写祭文。",
+ pub:"原载1937年4月《新中华报》；收入《毛泽东早期文稿》。",
+ bg:"1937年清明节，国共两党各派代表赴陕西中部县（今黄陵）祭扫黄帝陵。毛泽东撰写这篇祭文，追溯始祖创业，痛陈“琉台不守，三韩为墟”，宣示“还我河山，卫我国权”，被称为共产党人奔赴抗日前线的“出师表”。",
+ b:["赫赫始祖，吾华肇造。胄衍祀绵，岳峨河浩。聪明睿智，光被遐荒。建此伟业，雄立东方。",
+    "世变沧桑，中更蹉跌。越数千年，强邻蔑德。琉台不守，三韩为墟。辽海燕冀，汉奸何多！",
+    "以地事敌，敌欲岂足？人执笞绳，我为奴辱。懿维我祖，命世之英。涿鹿奋战，区宇以宁。",
+    "岂其苗裔，不武如斯：泱泱大国，让其沦胥？东等不才，剑屦俱奋。万里崎岖，为国效命。",
+    "频年苦斗，备历险夷。匈奴未灭，何以家为？各党各界，团结坚固。不论军民，不分贫富。",
+    "民族阵线，救国良方。四万万众，坚决抵抗。民主共和，改革内政。亿兆一心，战则必胜。",
+    "还我河山，卫我国权。此物此志，永矢勿谖。经武整军，昭告列祖。实鉴临之，皇天后土。"],
+ h:["还我河山，卫我国权"]},
+
+{t:"四言诗·为抗大开展生产运动题词",d:"1937年",p:"war",g:"四言诗",
+ n:"为抗大生产运动题词。",
+ pub:"见《毛泽东题词墨迹选》。",
+ bg:"抗战初期，陕甘宁边区物资困窘，抗大师生一面学习、一面开荒。毛泽东题此十六字，把“学习”与“生产”并列，是延安作风的一个注脚。",
+ b:["一面学习，一面生产，","克服困难，敌人丧胆。"]},
+
+{t:"四言诗·为《八路军军政杂志》题词",d:"1939年",p:"war",g:"四言诗",
+ n:"为八路军机关刊物题词。",
+ pub:"见《毛泽东题词墨迹选》；该刊1939年1月创刊于延安。",
+ bg:"《八路军军政杂志》由八路军总政治部主办，毛泽东为创刊题词。十六字讲战斗与学习不可偏废，与《论持久战》的思路一脉相承。",
+ b:["一面战斗，一面学习，","百折不回，再接再厉。"]},
+
+{t:"四言诗·题《中国妇女》之出版",d:"1939年6月",p:"war",g:"四言诗",
+ n:"为延安《中国妇女》创刊题词。",
+ pub:"为《中国妇女》杂志创刊题词，刊于1939年6月1日《中国妇女》第1卷第1期。",
+ bg:"1939年6月，《中国妇女》在延安创刊，毛泽东题写这则四言韵语。开篇即说“妇女解放，突起异军”，主张“男女并驾，如日方东”，把妇女看作一支异军突起的力量，是延安时期妇女主张的诗化表达。",
+ b:["妇女解放，突起异军。两万万众，奋发为雄。","男女并驾，如日方东。以此制敌，何敌不倾？",
+    "到之之法，艰苦斗争。世无难事，有志竟成。","有妇人焉，如旱望云。此编之作，伫看风行。"],
+ h:["男女并驾，如日方东"]},
+
+{t:"五律·挽戴安澜将军",d:"1943年3月",p:"war",g:"五律",
+ n:"悼远征军将领戴安澜，殉国于缅北。",
+ pub:"初刊于《人民文学》；收入《毛泽东诗词集》副编。",
+ bg:"1942年中国远征军入缅作战，第五军第二〇〇师师长戴安澜在同古、棠吉血战后突围，重伤殉国于缅北茅邦，年三十八。1943年3月，延安举行追悼大会，毛泽东送挽诗，称其“浴血东瓜守，驱倭棠吉归”。",
+ b:["外侮需人御，将军赋采薇。师称机械化，勇夺虎罴威。",
+    "浴血东瓜守，驱倭棠吉归。沙场竟殒命，壮志也无违。"],
+ h:["沙场竟殒命，壮志也无违"]},
+
+{t:"七律·重庆谈判",w:"存疑",d:"1945年9月",p:"war",g:"七律",
+ n:"重庆谈判期间所作，写两种政权的对照。",
+ pub:"收入《毛泽东诗词全编鉴赏》（2017年增订本）。",
+ bg:"1945年8月，毛泽东应蒋介石之邀赴重庆谈判，滞留四十余日。这首诗以“有田有地皆吾主，无法无天是为民”对照两个世界，末句“遍地哀鸿满城血，无非一念救苍生”点出此行本意。",
+ b:["有田有地皆吾主，无法无天是为民。",
+    "重庆有官皆墨吏，延安无土不黄金。",
+    "炸桥挖路为团结，夺地争城是斗争。",
+    "遍地哀鸿满城血，无非一念救苍生。"],
+ h:["遍地哀鸿满城血，无非一念救苍生"]},
+
+{t:"五律·张冠道中",d:"1947年",p:"war",g:"五律",
+ n:"转战陕北途中纪实，霜露戎衣。",
+ pub:"据作者身边工作人员抄件刊印；收入《毛泽东诗词集》副编。",
+ bg:"1947年3月，国民党军进攻延安，中共中央主动撤离，毛泽东化名“李德胜”，率中央机关在陕北山沟里与敌周旋。这首诗写转战途中的晨雾、霜露与戎衣冰霜，是长征之后又一段“马背上的日子”。",
+ b:["朝雾弥琼宇，征马嘶北风。露湿尘难染，霜笼鸦不惊。",
+    "戎衣犹铁甲，须眉等银冰。踟蹰张冠道，恍若塞上行。"]},
+
+{t:"五律·喜闻捷报",d:"1947年秋",p:"war",g:"五律",
+ n:"中秋闻西北战场捷报而作。",
+ pub:"据作者身边工作人员抄件刊印；收入《毛泽东诗词集》副编。",
+ bg:"1947年秋，西北野战军连续取得沙家店等战役胜利，扭转陕北战局。中秋之夜，毛泽东在转战途中闻捷报，写下“佳令随人至，明月傍云生”，末句“凯歌奏边城”是少见的轻松笔调。",
+ b:["秋风度河上，大野入苍穹。佳令随人至，明月傍云生。",
+    "故里鸿音绝，妻儿信未通。满宇频翘望，凯歌奏边城。"]},
+
+{t:"七律·人民解放军占领南京",d:"1949年4月",p:"war",g:"七律",
+ n:"南京解放当日作，号召“将革命进行到底”。",
+ pub:"《毛主席诗词》1963年版首次发表（1964年1月4日《人民日报》刊《诗词十首》）。",
+ bg:"1949年4月23日，人民解放军占领南京。毛泽东在北平香山双清别墅闻讯作诗，诗中用项羽“沽名”的典故，主张“宜将剩勇追穷寇”。手稿写毕被丢进纸篓，由田家英拾回保存，十四年后才公开发表。",
+ b:["钟山风雨起苍黄，百万雄师过大江。",
+    "虎踞龙盘今胜昔，天翻地覆慨而慷。",
+    "宜将剩勇追穷寇，不可沽名学霸王。",
+    "天若有情天亦老，人间正道是沧桑。"],
+ h:["宜将剩勇追穷寇，不可沽名学霸王","人间正道是沧桑"]},
+
+{t:"七律·和柳亚子先生",d:"1949年4月",p:"war",g:"七律",
+ n:"答柳亚子诗，劝其放开眼界。",
+ pub:"《诗刊》1957年1月号《旧体诗词十八首》首次披露。",
+ bg:"1949年3月，柳亚子到北平后作《感事呈毛主席》，流露退隐之意。4月29日毛泽东写此诗作答，追叙广州、重庆的旧谊，以“牢骚太盛防肠断，风物长宜放眼量”相劝，末句请他留在北平。",
+ b:["饮茶粤海未能忘，索句渝州叶正黄。",
+    "三十一年还旧国，落花时节读华章。",
+    "牢骚太盛防肠断，风物长宜放眼量。",
+    "莫道昆明池水浅，观鱼胜过富春江。"],
+ h:["牢骚太盛防肠断，风物长宜放眼量"]},
+
+{t:"五言诗·军队向前进",d:"1948年9月",p:"war",g:"五言诗",
+ n:"中央政治局会议提出的四句口号，五言韵语。",
+ pub:"1948年9月中共中央政治局会议提出，见《毛泽东年谱（1893—1949）》下卷；《毛泽东诗词全编鉴赏》作为韵语收录。",
+ bg:"1948年秋，解放战争进入决战阶段，中央政治局九月会议提出“军队向前进，生产长一寸，加强纪律性，革命无不胜”。四句五言，讲军队、生产、纪律与胜利的关系，随即成为全党全军的号令，也被当作诗来传。",
+ b:["军队向前进，生产长一寸。","加强纪律性，革命无不胜。"],
+ h:["加强纪律性，革命无不胜"]},
+
+/* —— 建设年代 —— */
+{t:"四言诗·公私兼顾",d:"1949年",p:"war",g:"四言诗",
+ n:"讲新民主主义经济方针的十六字。",
+ pub:"1949年提出“四面八方”政策时所作，见《毛泽东文集》相关论述。",
+ bg:"1949年春，毛泽东提出“公私兼顾、劳资两利、城乡互助、内外交流”的“四面八方”政策，作为恢复国民经济的总方针。四句十六字，后来常被单列成诗。",
+ b:["公私兼顾，劳资两利，","城乡互助，内外交流。"]},
+
+{t:"浣溪沙·和柳亚子先生",d:"1950年10月",p:"build",g:"词",
+ n:"国庆一周年，观剧后和柳亚子词。",
+ pub:"1951年1月23日《文汇报》连同柳亚子原词一起发表。",
+ bg:"1950年10月3日，中南海怀仁堂举行国庆晚会，演出歌舞剧《和平鸽》。柳亚子即席填《浣溪沙》，毛泽东步韵相和。“一唱雄鸡天下白”写新旧之变，“万方乐奏有于阗”写各民族同堂。",
+ b:["长夜难明赤县天，百年魔怪舞翩跹，人民五亿不团圆。",
+    "一唱雄鸡天下白，万方乐奏有于阗，诗人兴会更无前。"],
+ h:["一唱雄鸡天下白"]},
+
+{t:"浪淘沙·北戴河",d:"1954年夏",p:"build",g:"词",
+ n:"北戴河观海，追怀魏武遗篇。",
+ pub:"《诗刊》1957年1月号《旧体诗词十八首》首次披露。",
+ bg:"1954年夏，毛泽东在北戴河休养，几次到海边游泳、观潮。大雨中海浪滔天，他想起曹操北征乌桓后东临碣石写的《观沧海》，写下“萧瑟秋风今又是，换了人间”。",
+ b:["大雨落幽燕，白浪滔天，秦皇岛外打鱼船。一片汪洋都不见，知向谁边？",
+    "往事越千年，魏武挥鞭，东临碣石有遗篇。萧瑟秋风今又是，换了人间。"],
+ h:["萧瑟秋风今又是，换了人间"]},
+
+{t:"七律·和周世钊同志",d:"1955年10月",p:"build",g:"七律",
+ n:"重游岳麓山，答老友周世钊。",
+ pub:"初刊于《诗刊》；收入《毛泽东诗词集》。",
+ bg:"1955年6月，毛泽东回湖南，与一师老同学周世钊同游岳麓山，雨中登云麓宫。事后周世钊寄诗，毛泽东于10月4日回信并和此诗，“卅年仍到赫曦台”写三十年后重到旧地。",
+ b:["春江浩荡暂徘徊，又踏层峰望眼开。",
+    "风起绿洲吹浪去，雨从青野上山来。",
+    "尊前谈笑人依旧，域外鸡虫事可哀。",
+    "莫叹韶华容易逝，卅年仍到赫曦台。"]},
+
+{t:"五律·看山",d:"1955年",p:"build",g:"五律",
+ n:"杭州北高峰一带纪游。",
+ pub:"收入《毛泽东诗词集》副编。",
+ bg:"1955年，毛泽东在杭州主持起草农业合作化文件，工作之余多次登北高峰。诗中的飞凤亭、桃花岭、扇子岭、美人峰都是北高峰一带的山名与景点，末句写下山时晚鹰相迎。",
+ b:["三上北高峰，杭州一望空。飞凤亭边树，桃花岭上风。",
+    "热来寻扇子，冷去对美人。一片飘飖下，欢迎有晚鹰。"]},
+
+{t:"七绝·莫干山",d:"1955年",p:"build",g:"七绝",
+ n:"游莫干山，山路盘旋而车行如飞。",
+ pub:"收入《毛泽东诗词集》副编。",
+ bg:"1955年，毛泽东在杭州期间上莫干山。山道盘旋四十八弯，汽车一路飞驰，他戏称坐的是“七人房”（指七座轿车），写下这首轻快的小诗。",
+ b:["翻身复进七人房，回首峰峦入莽苍。","四十八盘才走过，风驰又已到钱塘。"]},
+
+{t:"七绝·五云山",d:"1955年",p:"build",g:"七绝",
+ n:"杭州五云山纪游。",
+ pub:"收入《毛泽东诗词集》副编。",
+ bg:"五云山在杭州西湖之南，山有五色云之传说。毛泽东在杭州期间登此山，写“五云山上五云飞，远接群峰近拂堤”，末句以野莺啼声作结，是难得的闲笔。",
+ b:["五云山上五云飞，远接群峰近拂堤。","若问杭州何处好，此中听得野莺啼。"]},
+
+{t:"水调歌头·游泳",d:"1956年6月",p:"build",g:"词",
+ n:"畅游长江，望武汉长江大桥工程，想三峡宏图。",
+ pub:"《诗刊》1957年1月号《旧体诗词十八首》首次披露。",
+ bg:"1956年5月，毛泽东到武汉，三次畅游长江。当时武汉长江大桥正在施工，“一桥飞架南北，天堑变通途”即写此景；下阕更想到三峡筑坝，“高峡出平湖”。",
+ b:["才饮长沙水，又食武昌鱼。万里长江横渡，极目楚天舒。不管风吹浪打，胜似闲庭信步，今日得宽馀。子在川上曰：逝者如斯夫！",
+    "风樯动，龟蛇静，起宏图。一桥飞架南北，天堑变通途。更立西江石壁，截断巫山云雨，高峡出平湖。神女应无恙，当惊世界殊。"],
+ h:["不管风吹浪打，胜似闲庭信步","一桥飞架南北，天堑变通途"]},
+
+{t:"蝶恋花·答李淑一",d:"1957年5月",p:"build",g:"词",
+ n:"答李淑一，悼杨开慧、柳直荀二位烈士。",
+ pub:"1958年1月1日《湖南师院》首发，1月7日《人民日报》刊载，1月25日《诗刊》转载。",
+ bg:"1957年2月，李淑一（杨开慧的同学、柳直荀的夫人）写信请毛泽东抄赠旧作《虞美人·枕上》。毛泽东回信说“开慧所述那一首不好”，另寄《游仙》一首相赠，后改题《答李淑一》。",
+ b:["我失骄杨君失柳，杨柳轻飏直上重霄九。问讯吴刚何所有，吴刚捧出桂花酒。",
+    "寂寞嫦娥舒广袖，万里长空且为忠魂舞。忽报人间曾伏虎，泪飞顿作倾盆雨。"],
+ h:["忽报人间曾伏虎，泪飞顿作倾盆雨"]},
+
+{t:"七绝·观潮",d:"1957年9月",p:"build",g:"七绝",
+ n:"海宁观潮之作。",
+ pub:"收入《毛泽东诗词集》副编。",
+ bg:"1957年9月11日，毛泽东到浙江海宁盐官镇观钱塘江潮。潮来时“千里波涛滚滚来”，观潮人群拥挤如阵，他写下这首七绝，以“铁马从容杀敌回”状潮头之势。",
+ b:["千里波涛滚滚来，雪花飞向钓鱼台。","人山纷赞阵容阔，铁马从容杀敌回。"]},
+
+{t:"七绝·刘蕡",d:"1958年3月",p:"build",g:"七绝",
+ n:"咏唐代直臣刘蕡，赞其“万马齐喑叫一声”。",
+ pub:"收入《毛泽东诗词集》副编，据作者审定的抄件刊印。",
+ bg:"1958年3月成都会议期间，毛泽东读《新唐书·刘蕡传》，在其对策旁批“起特奇”。刘蕡在唐文宗大和二年贤良方正科对策中直斥宦官专权，考官畏惧不敢录取，终身沉沦，客死浔阳。毛泽东作此诗，借古人之口写“敢言”二字。",
+ b:["千载长天起大云，中唐俊伟有刘蕡。","孤鸿铩羽悲鸣镝，万马齐喑叫一声。"],
+ h:["万马齐喑叫一声"]},
+
+{t:"七律二首·送瘟神",d:"1958年7月",p:"build",g:"七律",
+ n:"读余江县消灭血吸虫的报道，浮想联翩，夜不能寐。",
+ pub:"1958年10月3日《人民日报》发表，同时《诗刊》10月号刊出。",
+ bg:"1958年6月30日《人民日报》报道，江西余江县率先消灭血吸虫病。毛泽东读后“浮想联翩，夜不能寐”，次日清晨写成两首。第一首写旧社会“千村薜荔人遗矢”，第二首写新社会“六亿神州尽舜尧”。",
+ b:["##其一","绿水青山枉自多，华佗无奈小虫何！",
+    "千村薜荔人遗矢，万户萧疏鬼唱歌。",
+    "坐地日行八万里，巡天遥看一千河。",
+    "牛郎欲问瘟神事，一样悲欢逐逝波。",
+    "##其二","春风杨柳万千条，六亿神州尽舜尧。",
+    "红雨随心翻作浪，青山着意化为桥。",
+    "天连五岭银锄落，地动三河铁臂摇。",
+    "借问瘟君欲何往，纸船明烛照天烧。"],
+ h:["春风杨柳万千条，六亿神州尽舜尧","坐地日行八万里，巡天遥看一千河"]},
+
+{t:"七律·到韶山",d:"1959年6月",p:"build",g:"七律",
+ n:"阔别三十二年重回故乡。",
+ pub:"《毛主席诗词》1963年版首次发表（1964年1月4日《人民日报》刊《诗词十首》）。",
+ bg:"1959年6月25日，毛泽东回到阔别三十二年的韶山，住滴水洞，次日清晨到父母坟前鞠躬。他走访乡亲、设宴款待，写下“为有牺牲多壮志，敢教日月换新天”。",
+ b:["别梦依稀咒逝川，故园三十二年前。",
+    "红旗卷起农奴戟，黑手高悬霸主鞭。",
+    "为有牺牲多壮志，敢教日月换新天。",
+    "喜看稻菽千重浪，遍地英雄下夕烟。"],
+ h:["为有牺牲多壮志，敢教日月换新天"]},
+
+{t:"七律·登庐山",d:"1959年7月",p:"build",g:"七律",
+ n:"登庐山远眺，冷眼向洋看世界。",
+ pub:"《毛主席诗词》1963年版首次发表。",
+ bg:"1959年6月底，毛泽东上庐山，准备召开中央政治局扩大会议。登山途中写下此诗，从“跃上葱茏四百旋”写到“冷眼向洋看世界”，末句以陶渊明与桃花源作结，寄意颇深。",
+ b:["一山飞峙大江边，跃上葱茏四百旋。",
+    "冷眼向洋看世界，热风吹雨洒江天。",
+    "云横九派浮黄鹤，浪下三吴起白烟。",
+    "陶令不知何处去，桃花源里可耕田？"],
+ h:["冷眼向洋看世界，热风吹雨洒江天"]},
+
+{t:"七律·读报（其一）",d:"1959年11月",p:"build",g:"七律",
+ n:"读国际新闻而作，讥反华鼓噪。",
+ pub:"未公开发表；收入《毛泽东诗词全编鉴赏》，属时评之作。",
+ bg:"1950年代末，中苏分歧渐显，西方舆论鼓噪“反华”。毛泽东读报有感，写下这组七律，多用反语：把对方的咒骂照录过来，末句反手一击——“遍找全球侵略者，仅余中国一孤家”。",
+ b:["反苏昔忆闹群蛙，今日重看大反华。",
+    "恶煞腐心兴鼓吹，凶神张口吐烟霞。",
+    "神州岂止千重恶，赤县原藏万种邪。",
+    "遍找全球侵略者，仅余中国一孤家。"]},
+
+{t:"七律·读报（其二）",d:"1960年6月",p:"build",g:"七律",
+ n:"续咏时局，以“新闻岁岁寻常出”作结。",
+ pub:"未公开发表；收入《毛泽东诗词全编鉴赏》，属时评之作。",
+ bg:"此首作于1960年6月，讽刺赫鲁晓夫在东西方之间进退失据：“不和不战欲何如”。诗中“爱丽舍宫”“戴维营”皆实指，末联“新闻岁岁寻常出，独有今年出得殊”，语带冷峭。",
+ b:["托洛茨基返故居，不和不战欲何如。",
+    "青空飘落能言鸟，黑海翻腾愤怒鱼。",
+    "爱丽舍宫唇发紫，戴维营里面施朱。",
+    "新闻岁岁寻常出，独有今年出得殊。"]},
+
+{t:"七绝二首·纪念鲁迅八十寿辰",d:"1961年9月",p:"build",g:"七绝",
+ n:"鲁迅八十诞辰，作两绝句纪念。",
+ pub:"据作者身边工作人员抄件刊印；收入《毛泽东诗词集》副编。",
+ bg:"1961年9月25日是鲁迅八十诞辰，北京举行纪念大会。毛泽东作两首七绝，一首写鲁迅在“龙华喋血”后的骨气，一首写绍兴“名士乡”的人文渊源，推重之情溢于言表。",
+ b:["##其一","博大胆识铁石坚，刀光剑影任翔旋。",
+    "龙华喋血不眠夜，犹制小诗赋管弦。",
+    "##其二","鉴湖越台名士乡，忧忡为国痛断肠。",
+    "剑南歌接秋风吟，一例氤氲入诗囊。"]},
+
+{t:"七绝·为女民兵题照",d:"1961年2月",p:"build",g:"七绝",
+ n:"题女民兵照片。",
+ pub:"《毛主席诗词》1963年版首次发表。",
+ bg:"1960年代前期，各地组建民兵师，女民兵参加训练。1961年2月，毛泽东看到一位机要员在民兵训练时的持枪照片，在背面题写这四句，“不爱红装爱武装”由此流传。",
+ b:["飒爽英姿五尺枪，曙光初照演兵场。","中华儿女多奇志，不爱红装爱武装。"],
+ h:["中华儿女多奇志，不爱红装爱武装"]},
+
+{t:"七绝·屈原",d:"1961年秋",p:"build",g:"七绝",
+ n:"咏屈原，许其诗为“杀人刀”。",
+ pub:"最早披露于陈晋《毛泽东与文艺传统》（1992）；收入《毛泽东诗词集》副编。",
+ bg:"1961年秋，毛泽东重读《离骚》。屈原被放逐而赋《离骚》，他以“艾萧太盛椒兰少”写忠奸倒置，以“一跃冲向万里涛”许其殉道。此诗与《七绝·贾谊》《七律·咏贾谊》并列，是他咏史四首之一。",
+ b:["屈子当年赋楚骚，手中握有杀人刀。","艾萧太盛椒兰少，一跃冲向万里涛。"],
+ h:["屈子当年赋楚骚，手中握有杀人刀"]},
+
+{t:"七律·答友人",d:"1961年",p:"build",g:"七律",
+ n:"答周世钊等友人，写梦中的芙蓉国。",
+ pub:"《毛主席诗词》1963年版首次发表。",
+ bg:"1961年，周世钊、李达、乐天宇三位湖南友人寄赠诗作与斑竹、九嶷山墨刻等物。毛泽东写此诗作答，借湘妃斑竹的传说寄怀，晚年曾说“斑竹一枝千滴泪，红霞万朵百重衣”就是怀念杨开慧。",
+ b:["九嶷山上白云飞，帝子乘风下翠微。",
+    "斑竹一枝千滴泪，红霞万朵百重衣。",
+    "洞庭波涌连天雪，长岛人歌动地诗。",
+    "我欲因之梦寥廓，芙蓉国里尽朝晖。"],
+ h:["我欲因之梦寥廓，芙蓉国里尽朝晖"]},
+
+{t:"七绝·为李进同志题所摄庐山仙人洞照",d:"1961年9月",p:"build",g:"七绝",
+ n:"题庐山仙人洞照片。",
+ pub:"《毛主席诗词》1963年版首次发表。",
+ bg:"1961年9月9日，毛泽东为江青（李进）所摄庐山仙人洞照片题诗。照片上是暮色中的劲松与乱云，诗写“乱云飞渡仍从容”，末句“无限风光在险峰”后来引用极广。",
+ b:["暮色苍茫看劲松，乱云飞渡仍从容。","天生一个仙人洞，无限风光在险峰。"],
+ h:["无限风光在险峰"]},
+
+{t:"七律·和郭沫若同志",d:"1961年11月",p:"build",g:"七律",
+ n:"观《孙悟空三打白骨精》后和郭沫若。",
+ pub:"《毛主席诗词》1963年版首次发表。",
+ bg:"1961年10月，浙江绍剧团进京演出《孙悟空三打白骨精》。郭沫若看后作诗，把唐僧也一并斥责。毛泽东读后和诗，认为“僧是愚氓犹可训”，打击对象应分清，“今日欢呼孙大圣，只缘妖雾又重来”。",
+ b:["一从大地起风雷，便有精生白骨堆。",
+    "僧是愚氓犹可训，妖为鬼蜮必成灾。",
+    "金猴奋起千钧棒，玉宇澄清万里埃。",
+    "今日欢呼孙大圣，只缘妖雾又重来。"],
+ h:["金猴奋起千钧棒，玉宇澄清万里埃"]},
+
+{t:"卜算子·咏梅",d:"1961年12月",p:"build",g:"词",
+ n:"读陆游咏梅词，反其意而用之。",
+ pub:"《毛主席诗词》1963年版首次发表。",
+ bg:"1961年冬，国内经济困难，国际压力亦重。毛泽东读陆游《卜算子·咏梅》，嫌其孤寂消沉，遂“反其意而用之”，写梅花在百丈冰崖上仍报春、仍含笑，1962年2月曾手书此词赠刘思齐。",
+ b:["风雨送春归，飞雪迎春到。已是悬崖百丈冰，犹有花枝俏。",
+    "俏也不争春，只把春来报。待到山花烂漫时，她在丛中笑。"],
+ h:["待到山花烂漫时，她在丛中笑"]},
+
+{t:"七律·冬云",d:"1962年12月",p:"build",g:"七律",
+ n:"六十九岁生日作，写寒冬中的风骨。",
+ pub:"《毛主席诗词》1963年版首次发表。",
+ bg:"1962年冬，中苏论战公开化，国内刚渡过困难时期。12月26日，毛泽东六十九岁生日，写下“雪压冬云白絮飞”，以“梅花欢喜漫天雪，冻死苍蝇未足奇”自况。",
+ b:["雪压冬云白絮飞，万花纷谢一时稀。",
+    "高天滚滚寒流急，大地微微暖气吹。",
+    "独有英雄驱虎豹，更无豪杰怕熊罴。",
+    "梅花欢喜漫天雪，冻死苍蝇未足奇。"],
+ h:["独有英雄驱虎豹，更无豪杰怕熊罴"]},
+
+{t:"满江红·和郭沫若同志",d:"1963年1月",p:"build",g:"词",
+ n:"答郭沫若，写“只争朝夕”的紧迫。",
+ pub:"《毛主席诗词》1963年版首次发表。",
+ bg:"1963年元旦，郭沫若在《光明日报》发表《满江红·一九六三年元旦书怀》。毛泽东读后和作，写“小小寰球，有几个苍蝇碰壁”，又说“一万年太久，只争朝夕”。写成后曾书赠周恩来。",
+ b:["小小寰球，有几个苍蝇碰壁。嗡嗡叫，几声凄厉，几声抽泣。蚂蚁缘槐夸大国，蚍蜉撼树谈何易。正西风落叶下长安，飞鸣镝。",
+    "多少事，从来急；天地转，光阴迫。一万年太久，只争朝夕。四海翻腾云水怒，五洲震荡风雷激。要扫除一切害人虫，全无敌。"],
+ h:["一万年太久，只争朝夕"]},
+
+{t:"七律·吊罗荣桓同志",d:"1963年12月",p:"build",g:"七律",
+ n:"悼罗荣桓，末句寄“国有疑难可问谁”之痛。",
+ pub:"1978年9月9日《人民日报》首次发表。",
+ bg:"1963年12月16日，罗荣桓元帅病逝，是十大元帅中最早离世的一位。毛泽东参加追悼会，几夜不能入睡，写下这首诗。“战锦”指辽沈战役打锦州之决断，末句“国有疑难可问谁”是他对这位老部下的倚重。",
+ b:["记得当年草上飞，红军队里每相违。",
+    "长征不是难堪日，战锦方为大问题。",
+    "斥鷃每闻欺大鸟，昆鸡长笑老鹰非。",
+    "君今不幸离人世，国有疑难可问谁？"],
+ h:["君今不幸离人世，国有疑难可问谁"]},
+
+{t:"杂言诗·八连颂",d:"1963年8月",p:"build",g:"杂言诗",
+ n:"赞“南京路上好八连”，三字一句，朗朗上口。",
+ pub:"初刊于《解放军报》；收入《毛泽东诗词集》副编。",
+ bg:"上海警备区某部八连自1949年进驻南京路，身居闹市十四年，作风不改，被称为“南京路上好八连”。1963年4月国防部授予称号，8月1日毛泽东写下这首诗，末句“军民团结如一人，试看天下谁能敌”流传最广。",
+ b:["好八连，天下传。为什么？意志坚。为人民，几十年。拒腐蚀，永不沾。因此叫，好八连。",
+    "解放军，要学习。全军民，要自立。不怕压，不怕迫。不怕刀，不怕戟。不怕鬼，不怕魅。不怕帝，不怕贼。",
+    "奇儿女，如松柏。上参天，傲霜雪。纪律好，如坚壁。军事好，如霹雳。政治好，称第一。思想好，能分析。",
+    "分析好，大有益。益在哪？团结力。军民团结如一人，试看天下谁能敌。"],
+ h:["军民团结如一人，试看天下谁能敌"]},
+
+{t:"贺新郎·读史",d:"1964年春",p:"build",g:"词",
+ n:"读史感怀，纵览人类文明与阶级更替。",
+ pub:"1978年9月9日《人民日报》首次发表。",
+ bg:"1964年春，毛泽东通读史书，写下这首词。上阕从“人猿相揖别”写到石刀铜铁、疆场血流，下阕说“五帝三皇神圣事，骗了无涯过客”，把盗跖、庄屩、陈胜这样的反抗者举为风流人物。",
+ b:["人猿相揖别。只几个石头磨过，小儿时节。铜铁炉中翻火焰，为问何时猜得？不过几千寒热。人世难逢开口笑，上疆场彼此弯弓月。流遍了，郊原血。",
+    "一篇读罢头飞雪，但记得斑斑点点，几行陈迹。五帝三皇神圣事，骗了无涯过客。有多少风流人物？盗跖庄屩流誉后，更陈王奋起挥黄钺。歌未竟，东方白。"],
+ h:["一篇读罢头飞雪","歌未竟，东方白"]},
+
+{t:"七绝·贾谊",d:"1964年",p:"build",g:"七绝",
+ n:"咏贾谊，惜其才调而叹其哀伤。",
+ pub:"据作者身边工作人员抄件刊印；收入《毛泽东诗词集》副编。",
+ bg:"贾谊是西汉初年的政论家、文学家，被贬长沙，后为梁怀王太傅，梁王堕马死，他自责哀伤而卒，年三十三。毛泽东读《史记》《汉书》，对这位“年少峥嵘”的洛阳才子屡有评说，此诗即其一。",
+ b:["贾生才调世无伦，哭泣情怀吊屈文。","梁王堕马寻常事，何用哀伤付一生。"],
+ h:["梁王堕马寻常事，何用哀伤付一生"]},
+
+{t:"七律·咏贾谊",d:"1964年",p:"build",g:"七律",
+ n:"再咏贾谊，惜其才高而受疑猜。",
+ pub:"据作者身边工作人员抄件刊印；收入《毛泽东诗词集》副编。",
+ bg:"与前首七绝同时之作。诗中说贾谊“胸罗文章兵百万”，却“无计倾圣主”，终受疑猜，末句“千古同惜长沙傅”把同情推及千古失意之士。",
+ b:["少年倜傥廊庙才，壮志未酬事堪哀。",
+    "胸罗文章兵百万，胆照华国树千台。",
+    "雄英无计倾圣主，高节终竟受疑猜。",
+    "千古同惜长沙傅，空白汨罗步尘埃。"]},
+
+{t:"水调歌头·重上井冈山",d:"1965年5月",p:"build",g:"词",
+ n:"重上井冈山，三十八年弹指一挥间。",
+ pub:"《诗刊》1976年1月号发表（此前1967年日本《朝日新闻》曾披露）。",
+ bg:"1965年5月22日，毛泽东回到阔别三十八年的井冈山，住了七天，走访茨坪、黄洋界。词中“可上九天揽月，可下五洋捉鳖”“世上无难事，只要肯登攀”写的是重上故地的今昔之感。",
+ b:["久有凌云志，重上井冈山。千里来寻故地，旧貌变新颜。到处莺歌燕舞，更有潺潺流水，高路入云端。过了黄洋界，险处不须看。",
+    "风雷动，旌旗奋，是人寰。三十八年过去，弹指一挥间。可上九天揽月，可下五洋捉鳖，谈笑凯歌还。世上无难事，只要肯登攀。"],
+ h:["可上九天揽月，可下五洋捉鳖","世上无难事，只要肯登攀"]},
+
+{t:"念奴娇·井冈山",d:"1965年5月",p:"build",g:"词",
+ n:"与《重上井冈山》同时之作，故地重来。",
+ pub:"收入《毛泽东诗词集》副编。",
+ bg:"1965年重上井冈山期间所作，与《水调歌头》为姊妹篇。上阕写“参天万木”“车子飞如跃”的今日景象，下阕回想“犹记当时烽火里，九死一生如昨”。",
+ b:["参天万木，千百里，飞上南天奇岳。故地重来何所见，多了楼台亭阁。五井碑前，黄洋界上，车子飞如跃。江山如画，古代曾云海绿。",
+    "弹指三十八年，人间变了，似天渊翻覆。犹记当时烽火里，九死一生如昨。独有豪情，天际悬明月，风雷磅礴。一声鸡唱，万怪烟消云落。"],
+ h:["犹记当时烽火里，九死一生如昨"]},
+
+{t:"念奴娇·鸟儿问答",d:"1965年秋",p:"build",g:"词",
+ n:"鲲鹏与蓬间雀的问答，寓讽寓庄。",
+ pub:"《诗刊》1976年1月号发表。",
+ bg:"1963年，美英苏签署部分禁止核试验条约。毛泽东借《庄子·逍遥游》中鲲鹏与蓬间雀的对话，写两种眼界的分野，末句“不须放屁，试看天地翻覆”以口语入词，是他少见的笔法。",
+ b:["鲲鹏展翅，九万里，翻动扶摇羊角。背负青天朝下看，都是人间城郭。炮火连天，弹痕遍地，吓倒蓬间雀。怎么得了，哎呀我要飞跃。",
+    "借问君去何方，雀儿答道：有仙山琼阁。不见前年秋月朗，订了三家条约。还有吃的，土豆烧熟了，再加牛肉。不须放屁，试看天地翻覆。"]},
+
+{t:"七律·洪都",d:"1965年12月",p:"build",g:"七律",
+ n:"到南昌，怀祖逖闻鸡起舞，感后浪推前浪。",
+ pub:"1994年12月26日《人民日报》首次发表；收入《毛泽东诗词集》副编。",
+ bg:"1965年12月24日，毛泽东到南昌，住了近半月。洪都是南昌旧称，“到得洪都又一年”指1964年曾到此。诗中用祖逖中流击楫、闻鸡起舞的典故回顾戎马生涯，末联“年年后浪推前浪”寄望后人。",
+ b:["到得洪都又一年，祖生击楫至今传。",
+    "闻鸡久听南天雨，立马曾挥北地鞭。",
+    "鬓雪飞来成废料，彩云长在有新天。",
+    "年年后浪推前浪，江草江花处处鲜。"],
+ h:["年年后浪推前浪，江草江花处处鲜"]},
+
+{t:"卜算子·悼国际共产主义战士艾地同志",w:"非毛作",d:"1965年12月",p:"build",g:"词",
+ n:"借梅寄哀，悼印尼共产党主席艾地。",
+ pub:"见罗炽主编《毛泽东诗词鉴赏辞典》；收入《毛泽东诗词全编鉴赏》（2017年增订本）。",
+ bg:"1965年印尼“九三〇”事件后，印尼共产党遭血腥镇压，主席艾地遇害。时值隆冬，寒梅在窗外开着，毛泽东以梅寄哀：花先百花而开，却在春来凋残；但“花落自有花开日，蓄芳待来年”，悲悼收在希望里。",
+ b:["疏枝立寒窗，笑在百花前。奈何笑容难为久，春来反凋残。",
+    "残固不堪残，何须自寻烦？花落自有花开日，蓄芳待来年。"],
+ h:["花落自有花开日，蓄芳待来年"]},
+
+{t:"七律·有所思",d:"1966年6月",p:"build",g:"七律",
+ n:"南国凭栏，静听潇潇雨。",
+ pub:"收入《毛泽东诗词集》副编。",
+ bg:"1966年6月，毛泽东在韶山滴水洞住了十一天，这首七律即写于此时。“正是神都有事时，又来南国踏芳枝”，写的是山雨欲来之际的心境，末句“故国人民有所思”留白甚多。",
+ b:["正是神都有事时，又来南国踏芳枝。",
+    "青松怒向苍天发，败叶纷随碧水驰。",
+    "一阵风雷惊世界，满街红绿走旌旗。",
+    "凭阑静听潇潇雨，故国人民有所思。"]},
+
+{t:"四言诗·赠尼克松",w:"非诗",d:"1972年",p:"build",g:"四言诗",
+ n:"书赠美国总统尼克松的十二字。",
+ pub:"1972年2月尼克松访华时手书相赠，见多种记述。",
+ bg:"1972年2月21日尼克松抵京，毛泽东在中南海会见。谈话之后手书十二字相赠：“老叟坐凳，嫦娥奔月，走马观花。”当时未作解释，后人各有解说。",
+ b:["老叟坐凳，嫦娥奔月，走马观花。"],
+ h:["老叟坐凳，嫦娥奔月，走马观花"]},
+
+{t:"七律·读《封建论》呈郭老",d:"1973年",p:"build",g:"七律",
+ n:"读柳宗元《封建论》，呈郭沫若。",
+ pub:"收入《毛泽东诗词全编鉴赏》（2017年增订本）。",
+ bg:"1973年，毛泽东读柳宗元《封建论》，主张秦始皇推行郡县制是历史进步，不赞成郭沫若《十批判书》对秦始皇的贬抑，写诗呈郭沫若，“劝君少骂秦始皇，焚坑事业要商量”。",
+ b:["劝君少骂秦始皇，焚坑事业要商量。",
+    "祖龙魂死秦犹在，孔学名高实秕糠。",
+    "百代都行秦政法，十批不是好文章。",
+    "熟读唐人封建论，莫从子厚返文王。"]},
+
+{t:"诉衷情",w:"存疑",d:"1974年",p:"build",g:"词",
+ n:"晚年词稿，一作赠周恩来。",
+ pub:"1970年代以抄件流传，后收入多种毛泽东诗词合集。",
+ bg:"词写于暮年，问“江山靠谁守”，语意苍凉。此词长期以抄件流传，文本与系年各家所记略有出入。",
+ b:["当年忠贞为国酬，何曾怕断头？","如今天下红遍，江山靠谁守？","业未就，身躯倦，鬓已秋。","你我之辈，忍将夙夜，付与东流？"],
+ h:["如今天下红遍，江山靠谁守"]},
+
+{t:"七律·将革命进行到底",d:"1964—1974年间（网传）",p:"fake",g:"七律",w:"伪作",
+ n:"网传「未发表诗词」十七首之一。",
+ pub:"见网传《文革前后毛泽东写的诗词（十七首）》。2019年4月，中央党史和文献研究院、中央档案馆新闻发言人答记者问：该组十七首“全部是伪作”，中央档案馆馆藏中没有这些诗词。",
+ bg:"此诗是网帖中被吴正裕举作反例的一篇。他说，除首句外句句不合平仄，颔联颈联的对仗全不合格，诗意平直浅薄——毛泽东写律诗最擅对仗，不会是这样的手笔。",
+ b:["古今多少苍茫事，前车历历未能忘，","鸿门宴上宽纵敌，乌江边头何仓惶！","秀全空坐失良机，天京终于烟灰场，","急世英雄行大劫，莫顾尘界百创伤。"]},
+
+{t:"七绝·豫章西望彩云间",d:"1971年",p:"fake",g:"七绝",w:"戏改",
+ n:"戏改明人李攀龙的诗，只动末句。",
+ pub:"原作李攀龙《怀明卿》；戏改事见毛泽东诗词研究者的辨正文章，中央党史和文献研究院网站转载。",
+ bg:"“九一三”事件之后，毛泽东把李攀龙《怀明卿》的末句“秋风憔悴侍臣颜”改成“秋风怒在叛徒颜”，一字之易，态度尽出。全篇是别人的诗，只有这一处是他的笔。",
+ b:["豫章西望彩云间，九派长江九叠山。","高卧不须窥石镜，秋风怒在叛徒颜。"]},
+
+{t:"五律·西行",d:"1965年",p:"fake",g:"五律",w:"他人作·毛改",
+ n:"陈毅的诗，毛泽东改定。",
+ pub:"见1965年7月21日毛泽东致陈毅信；此诗收入《陈毅诗词选集》，非毛泽东作品。",
+ bg:"1965年，陈毅请毛泽东改诗，毛在信中逐处删改，改定的这首《西行》后来收进《陈毅诗词选集》。把给人改过的诗算作自己的作品，是“全编”“足本”一类出版物常犯的错。",
+ b:["万里西行急，乘风御太空。","不因鹏翼展，那得鸟途通。","海酿千钟酒，山裁万仞葱。","风雷驱大地，是处有亲朋。"]}
+];
+
+/* ============ 语录 ============ */
+const QUOTES = [
+ {t:"为 人 民",d:"宗旨、群众与责任",items:[
+  ["为人民服务。","《为人民服务》，1944年"],
+  ["我们这个队伍完全是为着解放人民的，是彻底地为人民的利益工作的。","《为人民服务》，1944年"],
+  ["人总是要死的，但死的意义有不同。……为人民利益而死，就比泰山还重。","《为人民服务》，1944年"],
+  ["人民，只有人民，才是创造世界历史的动力。","《论联合政府》，1945年"],
+  ["群众是真正的英雄，而我们自己则往往是幼稚可笑的。","《〈农村调查〉的序言和跋》，1941年"],
+  ["全心全意地为人民服务，一刻也不脱离群众。","《论联合政府》，1945年"],
+  ["我们的责任，是向人民负责。","《论联合政府》，1945年"],
+  ["一切为了群众，一切依靠群众，从群众中来，到群众中去。","《论联合政府》，1945年"],
+  ["关心群众生活，注意工作方法。","《关心群众生活，注意工作方法》，1934年"],
+  ["一切群众的实际生活问题，都是我们应当注意的问题。","《关心群众生活，注意工作方法》，1934年"],
+  ["我们应该深刻地注意群众生活的问题，从土地、劳动问题，到柴米油盐问题。","《关心群众生活，注意工作方法》，1934年"],
+  ["共产党人的一切言论行动，必须以合乎最广大人民群众的最大利益，为最广大人民群众所拥护为最高标准。","《论联合政府》，1945年"],
+  ["我们共产党人区别于其他任何政党的又一个显著的标志，就是和最广大的人民群众取得最密切的联系。","《论联合政府》，1945年"],
+  ["没有满腔的热忱，没有眼睛向下的决心，没有求知的渴望，没有放下臭架子、甘当小学生的精神，是一定不能做，也一定做不好的。","《〈农村调查〉的序言和跋》，1941年"],
+  ["我们共产党人好比种子，人民好比土地。","《关于重庆谈判》，1945年"],
+  ["紧紧地和中国人民站在一起，全心全意地为中国人民服务，就是这个军队的唯一的宗旨。","《论联合政府》，1945年"],
+  ["为什么人的问题，是一个根本的问题，原则的问题。","《在延安文艺座谈会上的讲话》，1942年"],
+  ["军民团结如一人，试看天下谁能敌。","《杂言诗·八连颂》，1963年"],
+  ["我们应当相信群众，我们应当相信党，这是两条根本的原理。","《关于农业合作化问题》，1955年"],
+  ["我们的一切工作干部，不论职位高低，都是人民的勤务员。","《一九四五年的任务》，1944年"],
+  ["只要我们依靠人民，坚决地相信人民群众的创造力是无穷无尽的，那就任何困难也能克服，任何敌人也不能压倒我们。","《论联合政府》，1945年"],
+  ["群众中蕴藏了一种极大的社会主义的积极性。","《〈中国农村的社会主义高潮〉的按语》，1955年"],
+  ["共产党员无论何时何地都不应以个人利益放在第一位，而应以个人利益服从于民族的和人民群众的利益。","《中国共产党在民族战争中的地位》，1938年"],
+  ["群众生产，群众利益，群众经验，群众情绪，这些都是领导干部们应时刻注意的。","《一九四五年的任务》，1944年"],
+  ["只要我们为人民的利益坚持好的，为人民的利益改正错的，我们这个队伍就一定会兴旺起来。","《为人民服务》，1944年"]
+ ]},
+ {t:"实 事 求 是",d:"调查、实践与政策",items:[
+  ["没有调查，没有发言权。","《反对本本主义》，1930年"],
+  ["中国革命斗争的胜利要靠中国同志了解中国情况。","《反对本本主义》，1930年"],
+  ["一切结论产生于调查情况的末尾，而不是在它的先头。","《反对本本主义》，1930年"],
+  ["调查就像「十月怀胎」，解决问题就像「一朝分娩」。","《反对本本主义》，1930年"],
+  ["「实事」就是客观存在着的一切事物，「是」就是客观事物的内部联系，即规律性，「求」就是我们去研究。","《改造我们的学习》，1941年"],
+  ["真理的标准只能是社会的实践。","《实践论》，1937年"],
+  ["实践、认识、再实践、再认识，这种形式，循环往复以至无穷。","《实践论》，1937年"],
+  ["感觉到了的东西，我们不能立刻理解它，只有理解了的东西才更深刻地感觉它。","《实践论》，1937年"],
+  ["你要知道梨子的滋味，你就得变革梨子，亲口吃一吃。","《实践论》，1937年"],
+  ["事物发展的根本原因，不是在事物的外部而是在事物的内部，在于事物内部的矛盾性。","《矛盾论》，1937年"],
+  ["矛盾着的对立面又统一，又斗争，由此推动事物的运动和变化。","《关于正确处理人民内部矛盾的问题》，1957年"],
+  ["我们看事情必须要看它的实质，而把它的现象只看作入门的向导。","《星星之火，可以燎原》，1930年"],
+  ["政策和策略是党的生命。","《关于情况的通报》，1948年"],
+  ["错误和挫折教训了我们，使我们比较地聪明起来了。","《〈共产党人〉发刊词》，1939年"],
+  ["任何新生事物的成长都是要经过艰难曲折的。","《关于正确处理人民内部矛盾的问题》，1957年"],
+  ["没有革命的理论，就不会有革命的运动。","《实践论》，1937年"],
+  ["对于马克思主义的理论，要能够精通它、应用它，精通的目的全在于应用。","《整顿党的作风》，1942年"],
+  ["我们要从国内外、省内外、县内外、区内外的实际情况出发，从其中引出其固有的而不是臆造的规律性。","《改造我们的学习》，1941年"],
+  ["马克思主义的「本本」是要学习的，但是必须同我国的实际情况相结合。","《反对本本主义》，1930年"],
+  ["没有抽象的马克思主义，只有具体的马克思主义。","《论新阶段》，1938年"],
+  ["世界上的事情是复杂的，是由各方面的因素决定的。看问题要从各方面去看，不能只从单方面看。","《关于重庆谈判》，1945年"],
+  ["真理是在同谬误作斗争中间发展起来的。","《关于正确处理人民内部矛盾的问题》，1957年"],
+  ["人的正确思想是从哪里来的？是从天上掉下来的吗？不是。是自己头脑里固有的吗？不是。人的正确思想，只能从社会实践中来。","《人的正确思想是从哪里来的？》，1963年"]
+ ]},
+ {t:"战 略 与 斗 争",d:"从星火到决胜",items:[
+  ["谁是我们的敌人？谁是我们的朋友？这个问题是革命的首要问题。","《中国社会各阶级的分析》，1925年"],
+  ["革命不是请客吃饭，不是做文章，不是绘画绣花。","《湖南农民运动考察报告》，1927年"],
+  ["星星之火，可以燎原。","《星星之火，可以燎原》，1930年"],
+  ["枪杆子里面出政权。","1927年八七会议"],
+  ["工农武装割据。","《井冈山的斗争》，1928年"],
+  ["敌进我退，敌驻我扰，敌疲我打，敌退我追。","红军游击战术，1928年"],
+  ["我们的原则是党指挥枪，而决不容许枪指挥党。","《战争和战略问题》，1938年"],
+  ["兵民是胜利之本。","《论持久战》，1938年"],
+  ["战争的伟力之最深厚的根源，存在于民众之中。","《论持久战》，1938年"],
+  ["武器是战争的重要的因素，但不是决定的因素，决定的因素是人不是物。","《论持久战》，1938年"],
+  ["伤其十指不如断其一指。","《中国革命战争的战略问题》，1936年"],
+  ["集中优势兵力，各个歼灭敌人。","《集中优势兵力，各个歼灭敌人》，1946年"],
+  ["一切反动派都是纸老虎。","1946年与美国记者斯特朗的谈话"],
+  ["存人失地，人地皆存；存地失人，人地皆失。","1947年转战陕北时语"],
+  ["在战略上我们要藐视一切敌人，在战术上我们要重视一切敌人。","1957年讲话"],
+  ["统一战线，武装斗争，党的建设，是中国共产党在中国革命中战胜敌人的三个法宝。","《〈共产党人〉发刊词》，1939年"],
+  ["我们不但善于破坏一个旧世界，我们还将善于建设一个新世界。","七届二中全会报告，1949年"],
+  ["我们的方针是针锋相对，寸土必争。","《抗日战争胜利后的时局和我们的方针》，1945年"],
+  ["不打无准备之仗，不打无把握之仗。","《目前形势和我们的任务》，1947年"],
+  ["一切战争的目的，在于消灭战争。","《论持久战》，1938年"],
+  ["封锁吧，封锁十年八年，中国的一切问题都解决了。","《别了，司徒雷登》，1949年"],
+  ["让那些内外反动派在我们面前发抖罢，让他们去说我们这也不行那也不行罢，中国人民的不屈不挠的努力必将稳步地达到自己的目的。","《中国人民站起来了》，1949年"]
+ ]},
+ {t:"学 习 与 青 年",d:"读书、使用与后来人",items:[
+  ["好好学习，天天向上。","1951年题词"],
+  ["世界是你们的，也是我们的，但是归根结底是你们的。你们青年人朝气蓬勃，正在兴旺时期，好像早晨八九点钟的太阳。","《在莫斯科会见中国留学生和实习生时的讲话》，1957年"],
+  ["读书是学习，使用也是学习，而且是更重要的学习。","《中国革命战争的战略问题》，1936年"],
+  ["学习的敌人是自己的满足，要认真学习一点东西，必须从不自满开始。","《中国共产党在民族战争中的地位》，1938年"],
+  ["情况是在不断地变化，要使自己的思想适应新的情况，就得学习。","1957年讲话"],
+  ["古为今用，洋为中用。","1964年关于文艺工作的批示"],
+  ["百花齐放，百家争鸣。","1956年"],
+  ["身体好，学习好，工作好。","1953年接见青年团二大主席团时的祝词"],
+  ["知识分子如果不和工农民众相结合，则将一事无成。","《五四运动》，1939年"],
+  ["虚心使人进步，骄傲使人落后。","八大开幕词，1956年"],
+  ["我们应当谦虚，谨慎，戒骄，戒躁，全心全意地为中国人民服务。","七届二中全会报告，1949年"],
+  ["夺取全国胜利，这只是万里长征走完了第一步。","七届二中全会报告，1949年"],
+  ["中国人民从此站立起来了。","《中国人民站起来了》，1949年"],
+  ["我们中国人是有骨气的。","《别了，司徒雷登》，1949年"],
+  ["没有文化的军队是愚笨的军队，而愚笨的军队是不能战胜敌人的。","《文化工作中的统一战线》，1944年"],
+  ["我们的教育方针，应该使受教育者在德育、智育、体育几方面都得到发展，成为有社会主义觉悟的有文化的劳动者。","《关于正确处理人民内部矛盾的问题》，1957年"],
+  ["洋八股必须废止，空洞抽象的调头必须少唱，教条主义必须休息。","《反对党八股》，1942年"],
+  ["一切外国的东西，如同我们对于食物一样，必须经过自己的口腔咀嚼和胃肠运动。","《新民主主义论》，1940年"],
+  ["民族的科学的大众的文化，就是人民大众反帝反封建的文化。","《新民主主义论》，1940年"]
+ ]},
+ {t:"奋 斗 与 意 志",d:"决心、自力与登攀",items:[
+  ["下定决心，不怕牺牲，排除万难，去争取胜利。","《愚公移山》，1945年"],
+  ["自己动手，丰衣足食。","1939年"],
+  ["自力更生，艰苦奋斗。","抗战时期题词"],
+  ["世上无难事，只要肯登攀。","《水调歌头·重上井冈山》，1965年"],
+  ["一万年太久，只争朝夕。","《满江红·和郭沫若同志》，1963年"],
+  ["与天奋斗，其乐无穷；与地奋斗，其乐无穷；与人奋斗，其乐无穷。","早期读书笔记"],
+  ["人是要有一点精神的。","1960年代讲话"],
+  ["一个人做点好事并不难，难的是一辈子做好事，不做坏事。","1940年吴玉章寿辰祝词"],
+  ["世界上怕就怕「认真」二字，共产党就最讲认真。","《在莫斯科共产党和工人党代表会议上的讲话》，1957年"],
+  ["我们中华民族有同自己的敌人血战到底的气概，有在自力更生的基础上光复旧物的决心，有自立于世界民族之林的能力。","《论反对日本帝国主义的策略》，1935年"],
+  ["艰苦的工作就像担子，摆在我们的面前，看我们敢不敢承担。","《关于重庆谈判》，1945年"],
+  ["中国人死都不怕，还怕困难吗？","《别了，司徒雷登》，1949年"],
+  ["中国应当对于人类有较大的贡献。","《纪念孙中山先生》，1956年"],
+  ["我们面前的困难是有的，而且是很多的，但是我们确信：一切困难都将被全国人民的英勇奋斗所战胜。","《中国人民站起来了》，1949年"],
+  ["我们的同志在困难的时候，要看到成绩，要看到光明，要提高我们的勇气。","《为人民服务》，1944年"],
+  ["有利的情况和主动的恢复，产生于「再坚持一下」的努力之中。","《论持久战》，1938年"],
+  ["前途是光明的，道路是曲折的。","《关于重庆谈判》，1945年"],
+  ["这个军队具有一往无前的精神，它要压倒一切敌人，而决不被敌人所屈服。","《论联合政府》，1945年"],
+  ["一不怕苦，二不怕死。","1969年关于某部事迹报告的批示"]
+ ]},
+ {t:"人 生 与 修 养",d:"胸怀、生死与境界",items:[
+  ["我们都是来自五湖四海，为了一个共同的革命目标，走到一起来了。","《为人民服务》，1944年"],
+  ["一个人能力有大小，但只要有这点精神，就是一个高尚的人，一个纯粹的人，一个有道德的人，一个脱离了低级趣味的人，一个有益于人民的人。","《纪念白求恩》，1939年"],
+  ["彻底的唯物主义者是无所畏惧的。","《在中国共产党全国宣传工作会议上的讲话》，1957年"],
+  ["世界观的转变是一个根本的转变。","《关于正确处理人民内部矛盾的问题》，1957年"],
+  ["牢骚太盛防肠断，风物长宜放眼量。","《七律·和柳亚子先生》，1949年"],
+  ["自信人生二百年，会当水击三千里。","青年时期残句"],
+  ["数风流人物，还看今朝。","《沁园春·雪》，1936年"],
+  ["雄关漫道真如铁，而今迈步从头越。","《忆秦娥·娄山关》，1935年"],
+  ["人固有一死，或重于泰山，或轻于鸿毛。","引司马迁语，《为人民服务》，1944年"],
+  ["我们如果有缺点，就不怕别人批评指出。","《为人民服务》，1944年"],
+  ["只要你说得对，我们就改正。","《为人民服务》，1944年"],
+  ["共产党人必须随时准备坚持真理，因为任何真理都是符合于人民利益的。","《论联合政府》，1945年"],
+  ["我们大家要学习他毫无自私自利之心的精神。","《纪念白求恩》，1939年"],
+  ["我们的干部要关心每一个战士，一切革命队伍的人都要互相关心，互相爱护，互相帮助。","《为人民服务》，1944年"],
+  ["要奋斗就会有牺牲，死人的事是经常发生的。","《为人民服务》，1944年"],
+  ["我们的目的一定要达到，我们的目的一定能够达到。","《中国人民站起来了》，1949年"]
+ ]},
+ {t:"党 建 与 作 风",d:"组织、纪律与自我批评",items:[
+  ["政治路线确定之后，干部就是决定的因素。","《中国共产党在民族战争中的地位》，1938年"],
+  ["指导伟大的革命，要有伟大的党，要有许多最好的干部。","《中国共产党在民族战争中的地位》，1938年"],
+  ["共产党员应是实事求是的模范，又是具有远见卓识的模范。","《中国共产党在民族战争中的地位》，1938年"],
+  ["我们要建设的一个大党，不是一个「乌合之众」的党，而是一个独立的、有战斗力的党。","《〈共产党人〉发刊词》，1939年"],
+  ["有无认真的自我批评，也是我们和其他政党互相区别的显著的标志之一。","《论联合政府》，1945年"],
+  ["惩前毖后，治病救人。","《整顿党的作风》，1942年"],
+  ["团结——批评——团结。","《关于正确处理人民内部矛盾的问题》，1957年"],
+  ["反对主观主义以整顿学风，反对宗派主义以整顿党风，反对党八股以整顿文风。","《整顿党的作风》，1942年"],
+  ["务必使同志们继续地保持谦虚、谨慎、不骄、不躁的作风，务必使同志们继续地保持艰苦奋斗的作风。","七届二中全会报告，1949年"],
+  ["贪污和浪费是极大的犯罪。","《我们的经济政策》，1934年"],
+  ["民主集中制，就是在民主基础上的集中，在集中指导下的民主。","《论联合政府》，1945年"],
+  ["党内批评是坚强党的组织、增加党的战斗力的武器。","《关于纠正党内的错误思想》，1929年"],
+  ["自由主义是一种腐蚀剂，使团结涣散，关系松懈，工作消极，意见分歧。","《反对自由主义》，1937年"],
+  ["支部建在连上。","《井冈山的斗争》，1928年"]
+ ]}
+];
+
+/* ============ 搜索底层：归一化、拼音、近似 ============ */
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const CJK = /[\u4e00-\u9fff]/;
+
+const PYMAP = (function(){
+  const m = Object.create(null);
+  for(const p in PY_GROUPS){
+    const chars = PY_GROUPS[p];
+    for(let i=0;i<chars.length;i++){ if(!m[chars[i]]) m[chars[i]] = p; }
+  }
+  return m;
+})();
+
+function analyze(raw){
+  let t = "", map = [], py = "", ini = "", pyIdx = [], iniIdx = [];
+  for(let i=0;i<raw.length;i++){
+    const ch = raw[i];
+    if(!/[\u4e00-\u9fa5A-Za-z0-9]/.test(ch)) continue;
+    const idx = t.length;
+    t += ch; map.push(i);
+    const p = CJK.test(ch) ? (PYMAP[ch] || "") : ch.toLowerCase();
+    pyIdx[idx] = py.length; py += p;
+    iniIdx[idx] = ini.length; ini += p ? p[0] : "";
+  }
+  return {raw, t, map, py, ini, pyIdx, iniIdx};
+}
+
+function charAtPy(A, off){
+  for(let i=0;i<A.pyIdx.length;i++) if(A.pyIdx[i] === off) return i;
+  return -1;
+}
+function charsInPy(A, start, end){
+  let n = 0;
+  for(let i=0;i<A.pyIdx.length;i++){
+    const p = A.pyIdx[i];
+    if(p >= start && p < end) n++;
+  }
+  return n;
+}
+
+/* 找一段文本里 term 的所有位置：[起始字序号, 长度, 匹配方式] */
+function findSpans(A, term){
+  const out = [];
+  let i = 0;
+  while((i = A.t.indexOf(term, i)) !== -1){ out.push([i, term.length, "exact"]); i += term.length; }
+  if(out.length) return out;
+
+  if(/^[a-z]{2,}$/.test(term) && A.py.indexOf(term) !== -1){
+    let j = 0;
+    while((j = A.py.indexOf(term, j)) !== -1){
+      const s = charAtPy(A, j);
+      const n = charsInPy(A, j, j + term.length);
+      if(s >= 0 && n > 0) out.push([s, n, "pinyin"]);
+      j += term.length;
+    }
+    if(out.length) return out;
+  }
+
+  if(/^[a-z]{2,}$/.test(term) && A.ini.indexOf(term) !== -1){
+    let j = 0;
+    while((j = A.ini.indexOf(term, j)) !== -1){
+      out.push([j, term.length, "pinyin"]);
+      j += term.length;
+    }
+    if(out.length) return out;
+  }
+
+  if(term.length >= 3 && A.t.length >= term.length){
+    for(let s=0;s + term.length <= A.t.length;s++){
+      let d = 0;
+      for(let k=0;k<term.length;k++){
+        if(A.t[s+k] !== term[k]){ d++; if(d > 1) break; }
+      }
+      if(d <= 1) out.push([s, term.length, "fuzzy"]);
+    }
+  }
+  return out;
+}
+
+function searchTerms(kw){
+  return (kw || "").trim().split(/[\s，。、；：,;]+/).map(s=>s.trim()).filter(Boolean);
+}
+function termNorm(term){ return term.replace(/[^\u4e00-\u9fa5A-Za-z0-9]/g,"").toLowerCase(); }
+
+/* 把一行渲染成带高亮的 HTML */
+function decorate(raw, terms, hots){
+  const A = analyze(raw);
+  const spans = [];
+  terms.forEach(term=>{
+    findSpans(A, term).forEach(([s, n, kind])=>{
+      const rs = A.map[s], re = A.map[s + n - 1] + 1;
+      spans.push({s:rs, e:re, c:"hit", kind});
+    });
+  });
+  if(!terms.length){
+    (hots || []).forEach(h=>{
+      const sp = findSpans(A, h)[0];
+      if(sp){
+        const rs = A.map[sp[0]], re = A.map[sp[0] + sp[1] - 1] + 1;
+        spans.push({s:rs, e:re, c:"hl"});
+      }
+    });
+  }
+  if(!spans.length) return esc(raw);
+  spans.sort((a,b)=> a.s - b.s || b.e - a.e);
+  const picked = [];
+  let last = -1;
+  spans.forEach(sp=>{ if(sp.s >= last){ picked.push(sp); last = sp.e; } });
+  let out = "", pos = 0;
+  picked.forEach((sp, idx)=>{
+    let e = sp.e;
+    const next = picked[idx+1] ? picked[idx+1].s : raw.length;
+    while(e < next && /[，。！？；：、,.!?;:]/.test(raw[e])) e++;
+    out += esc(raw.slice(pos, sp.s)) + '<mark class="' + sp.c + '">' + esc(raw.slice(sp.s, e)) + '</mark>';
+    pos = e;
+  });
+  return out + esc(raw.slice(pos));
+}
+
+/* 整首诗的检索文本与匹配情况 */
+function poemHay(p){
+  return analyze(p.t + p.d + p.n + p.b.join("") + p.pub);
+}
+function matchPoem(p, terms, info){
+  const A = poemHay(p);
+  let ok = true, fuzzy = false, pinyin = false;
+  for(const term of terms){
+    const sp = findSpans(A, term);
+    if(!sp.length){ ok = false; break; }
+    if(sp[0][2] === "fuzzy") fuzzy = true;
+    if(sp[0][2] === "pinyin") pinyin = true;
+  }
+  if(!ok) return false;
+  if(info){
+    info.fuzzy = info.fuzzy || fuzzy;
+    info.pinyin = info.pinyin || pinyin;
+  }
+  return true;
+}
+
+/* ============ 筛选与渲染 ============ */
+let curPeriod = "all";
+let curType = "all";
+const PERIODS = [["all","全部"],["youth","青年时代"],["jinggang","井冈山"],["longmarch","长征"],["war","延安与解放"],["build","建设年代"],["fake","存疑与伪作"]];
+const TYPES = [["all","全部"],["七律","七律"],["七绝","七绝"],["五律","五律"],["五古","五古"],["五言诗","五言"],["七古","七古"],["四言诗","四言"],["六言诗","六言"],["杂言诗","杂言"],["词","词"]];
+
+const pass = (p, period, type)=> (period === "all" || p.p === period) && (type === "all" || p.g === type);
+
+function buildFilters(){
+  const prow = $("#periodRow"), trow = $("#typeRow");
+  PERIODS.forEach(([k, label])=>{
+    const b = document.createElement("button");
+    b.className = "chip"; b.dataset.p = k;
+    b.setAttribute("aria-pressed", k === curPeriod ? "true" : "false");
+    b.innerHTML = esc(label) + '<span class="n"></span>';
+    prow.insertBefore(b, $("#count"));
+  });
+  TYPES.forEach(([k, label])=>{
+    const b = document.createElement("button");
+    b.className = "chip"; b.dataset.t = k;
+    b.setAttribute("aria-pressed", k === curType ? "true" : "false");
+    b.innerHTML = esc(label) + '<span class="n"></span>';
+    trow.appendChild(b);
+  });
+}
+
+function refreshChips(){
+  $("#periodRow").querySelectorAll(".chip").forEach(b=>{
+    b.setAttribute("aria-pressed", b.dataset.p === curPeriod ? "true" : "false");
+    b.querySelector(".n").textContent = POEMS.filter(p=>pass(p, b.dataset.p, curType)).length;
+  });
+  $("#typeRow").querySelectorAll(".chip").forEach(b=>{
+    b.setAttribute("aria-pressed", b.dataset.t === curType ? "true" : "false");
+    b.querySelector(".n").textContent = POEMS.filter(p=>pass(p, curPeriod, b.dataset.t)).length;
+  });
+}
+
+function setHint(){ /* 不再显示匹配方式提示，保持界面干净 */ }
+
+function renderPoems(){
+  const box = $("#poems");
+  const terms = searchTerms($("#q").value).map(termNorm).filter(Boolean);
+  const info = {fuzzy:false, pinyin:false};
+  let list = POEMS.filter(p=>{
+    if(!pass(p, curPeriod, curType)) return false;
+    if(!terms.length) return true;
+    return matchPoem(p, terms, info);
+  });
+  if(terms.length){
+    list = list.map((p, i)=>({
+      p, i, rank: terms.some(t=>findSpans(analyze(p.t), t).length) ? 0 : 1
+    })).sort((a,b)=> a.rank - b.rank || a.i - b.i).map(x=>x.p);
+  }
+  const total = list.length;
+  if(terms.length && total > 40) list = list.slice(0, 40);
+  $("#count").textContent = terms.length
+    ? ("找到 " + total + " 首" + (total > 40 ? "（显示前 40）" : ""))
+    : ("共 " + total + " 首");
+  setHint(info.fuzzy, info.pinyin, terms.length && list.length);
+  if(!list.length){
+    box.innerHTML = '<p class="empty">没有找到相关的诗词。<br>可以试试「苍山如海」「不似春光」，或只打两三个字，也能按拼音、近音找到。</p>';
+    return;
+  }
+  box.innerHTML = list.map(p=>{
+    const body = p.b.map(line=>{
+      if(line.startsWith("##")) return '<p class="sec">'+esc(line.slice(2))+'</p>';
+      return '<p>'+decorate(line, terms, p.h)+'</p>';
+    }).join("");
+    const kapai = (p.g === "词") ? " · " + esc(p.t.split("·")[0]) : "";
+    return '<article class="poem" data-title="'+esc(p.t)+'">'+
+      '<div class="p-head"><h3>'+decorate(p.t, terms, [])+'</h3><span class="meta">'+esc(p.d)+' · '+esc(p.g)+kapai+'</span>'+(p.w?'<span class="wt">'+esc(p.w)+'</span>':'')+'</div>'+
+      '<div class="verse">'+body+'</div>'+
+      '<p class="note">'+esc(p.n)+'</p>'+
+      '<p class="pub"><b>出处</b><span>'+decorate(p.pub, terms, [])+'</span></p>'+
+      '<div class="p-foot"><button class="linkbtn act-bg">背景与出处</button><button class="linkbtn act-copy">复制</button></div>'+
+    '</article>';
+  }).join("");
+}
+
+function renderQuotes(){
+  const terms = searchTerms($("#q").value).map(termNorm).filter(Boolean);
+  const box = $("#quotes");
+  const info = {fuzzy:false, pinyin:false};
+  const html = QUOTES.map(g=>{
+    const items = g.items.filter(it=>{
+      if(!terms.length) return true;
+      const A = analyze(it[0] + (it[1] || ""));
+      let ok = true;
+      terms.forEach(t=>{
+        const sp = findSpans(A, t);
+        if(!sp.length) ok = false;
+        else { if(sp[0][2]==="fuzzy") info.fuzzy = true; if(sp[0][2]==="pinyin") info.pinyin = true; }
+      });
+      return ok;
+    });
+    if(!items.length) return "";
+    return '<section class="qgroup"><h2>'+g.t+'</h2><p class="desc">'+esc(g.d)+'</p>'+
+      items.map(it=>'<div class="q" data-q="'+esc(it[0])+'"><p class="txt">'+decorate(it[0], terms, [])+'</p>'+
+        (it[1] ? '<p class="src">—— ' + decorate(it[1], terms, []) + '</p>' : '')+'</div>').join("")+
+      '</section>';
+  }).join("");
+  box.innerHTML = html || '<p class="empty">没有找到相关的语录，换个说法试试。</p>';
+  const n = box.querySelectorAll(".q").length;
+  $("#count").textContent = terms.length ? ("找到 " + n + " 则") : ("共 " + n + " 则");
+  setHint(info.fuzzy, info.pinyin, terms.length && n);
+}
+
+/* ============ 详情弹层 ============ */
+const modal = $("#modal");
+function openDetail(title){
+  const p = POEMS.find(x=>x.t === title);
+  if(!p) return;
+  $("#mTitle").textContent = p.t;
+  const kapai = (p.g === "词") ? " · " + p.t.split("·")[0] : "";
+  $("#mMeta").innerHTML = esc(p.d + " · " + p.g + kapai) + (p.w ? ' <span class="wt">' + esc(p.w) + '</span>' : "");
+  $("#mBody").innerHTML = p.b.map(line=>{
+    if(line.startsWith("##")) return '<p class="sec">'+esc(line.slice(2))+'</p>';
+    return '<p>'+esc(line)+'</p>';
+  }).join("");
+  $("#mBg").textContent = p.bg;
+  $("#mPub").textContent = p.pub;
+  $("#mCopy").dataset.title = p.t;
+  modal.classList.add("on");
+  modal.setAttribute("aria-hidden","false");
+  document.body.style.overflow = "hidden";
+  $(".sheet").scrollTop = 0;
+}
+function closeDetail(){
+  modal.classList.remove("on");
+  modal.setAttribute("aria-hidden","true");
+  document.body.style.overflow = "";
+}
+
+/* ============ 交互 ============ */
+$("#filters").addEventListener("click", e=>{
+  const btn = e.target.closest(".chip");
+  if(!btn) return;
+  if(btn.dataset.p !== undefined) curPeriod = btn.dataset.p;
+  if(btn.dataset.t !== undefined) curType = btn.dataset.t;
+  refreshChips();
+  renderPoems();
+});
+
+const tabs = $("#tabs");
+tabs.addEventListener("click", e=>{
+  const btn = e.target.closest("button");
+  if(!btn) return;
+  const view = btn.dataset.view;
+  [...tabs.querySelectorAll("button")].forEach(b=>b.setAttribute("aria-selected", b===btn ? "true" : "false"));
+  ["poems","quotes","about"].forEach(v=>{
+    document.getElementById("view-"+v).hidden = (v !== view);
+  });
+  $("#hero").style.display = (view === "about") ? "none" : "";
+  if(view === "poems") renderPoems();
+  if(view === "quotes") renderQuotes();
+});
+
+let timer;
+let composing = false;
+function runSearch(){
+  const active = tabs.querySelector('button[aria-selected="true"]').dataset.view;
+  if(active === "poems") renderPoems();
+  else if(active === "quotes") renderQuotes();
+}
+$("#q").addEventListener("compositionstart", ()=>{ composing = true; });
+$("#q").addEventListener("compositionend", ()=>{ composing = false; runSearch(); });
+$("#q").addEventListener("input", ()=>{
+  if(composing) return;
+  clearTimeout(timer);
+  timer = setTimeout(runSearch, 60);
+});
+$("#q").addEventListener("change", runSearch);
+$("#q").addEventListener("search", runSearch);
+$("#q").addEventListener("keydown", e=>{
+  if(e.key === "Escape"){
+    e.target.value = "";
+    const active = tabs.querySelector('button[aria-selected="true"]').dataset.view;
+    if(active === "poems") renderPoems(); else if(active === "quotes") renderQuotes();
+  }
+});
+
+function toast(msg){
+  const t = $("#toast");
+  t.textContent = msg;
+  t.classList.add("on");
+  clearTimeout(t._t);
+  t._t = setTimeout(()=>t.classList.remove("on"), 1500);
+}
+function copyText(text){
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(()=>toast("已复制"), ()=>toast("复制失败"));
+  }else{
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand("copy"); toast("已复制"); }catch(err){ toast("复制失败"); }
+    document.body.removeChild(ta);
+  }
+}
+function poemText(p){
+  return p.t + "（" + p.d + "）\n" + p.b.filter(l=>!l.startsWith("##")).join("\n") + "\n\n出处：" + p.pub;
+}
+$("#poems").addEventListener("click", e=>{
+  const card = e.target.closest(".poem");
+  if(!card) return;
+  const p = POEMS.find(x=>x.t === card.dataset.title);
+  if(!p) return;
+  if(e.target.closest(".act-copy")){ copyText(poemText(p)); return; }
+  if(document.documentElement.dataset.recite === "on" && !card.classList.contains("revealed")){
+    card.classList.add("revealed"); return;
+  }
+  openDetail(card.dataset.title);
+});
+$("#quotes").addEventListener("click", e=>{
+  const q = e.target.closest(".q");
+  if(q) copyText(q.dataset.q);
+});
+$("#mClose").addEventListener("click", closeDetail);
+modal.addEventListener("click", e=>{ if(e.target === modal) closeDetail(); });
+$("#mCopy").addEventListener("click", ()=>{
+  const p = POEMS.find(x=>x.t === $("#mCopy").dataset.title);
+  if(p) copyText(poemText(p));
+});
+
+/* 字号 */
+const sizes = [1, 1.12, 1.24];
+let si = 0;
+$("#fsBtn").addEventListener("click", ()=>{
+  si = (si + 1) % sizes.length;
+  document.documentElement.style.setProperty("--fs", sizes[si]);
+  toast("字号 " + ["标准","较大","最大"][si]);
+});
+
+/* 夜读 */
+$("#themeBtn").addEventListener("click", ()=>{
+  const cur = document.documentElement.dataset.theme;
+  const next = cur === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = next;
+  $("#themeBtn").textContent = next === "dark" ? "昼" : "夜";
+  try{ localStorage.setItem("mzd-theme", next); }catch(err){}
+});
+try{
+  if(localStorage.getItem("mzd-theme") === "dark"){
+    document.documentElement.dataset.theme = "dark";
+    $("#themeBtn").textContent = "昼";
+  }
+}catch(err){}
+
+/* 背诵模式 */
+const reciteBtn = $("#reciteBtn");
+function setRecite(on, silent){
+  if(on){ document.documentElement.dataset.recite = "on"; }
+  else{ delete document.documentElement.dataset.recite; }
+  reciteBtn.classList.toggle("on", on);
+  reciteBtn.setAttribute("aria-pressed", on ? "true" : "false");
+  reciteBtn.title = on ? "背诵模式：点卡片揭开诗文" : "开启背诵模式";
+  document.querySelectorAll(".poem.revealed").forEach(c=>c.classList.remove("revealed"));
+  try{ localStorage.setItem("mzd-recite", on ? "on" : ""); }catch(err){}
+  if(!silent) toast(on ? "背诵模式：先看题目，点卡片揭开诗文" : "已退出背诵模式");
+}
+reciteBtn.addEventListener("click", ()=>{
+  setRecite(document.documentElement.dataset.recite !== "on");
+});
+try{ if(localStorage.getItem("mzd-recite") === "on") setRecite(true, true); }catch(err){}
+
+/* 随机一首 */
+$("#randBtn").addEventListener("click", ()=>{
+  const pool = POEMS.filter(p=>p.p !== "fake");
+  const p = pool[Math.floor(Math.random() * pool.length)];
+  openDetail(p.t);
+});
+
+/* 初始化 */
+buildFilters();
+refreshChips();
+renderPoems();
+</script>
+</body>
+</html>
